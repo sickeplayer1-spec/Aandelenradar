@@ -1,0 +1,117 @@
+[
+  {
+    "sector": "Energie",
+    "name": "Saudi Aramco",
+    "ticker": "2222.SR"
+  },
+  {
+    "sector": "Energie",
+    "name": "ExxonMobil",
+    "ticker": "XOM"
+  },
+  {
+    "sector": "Energie",
+    "name": "PetroChina",
+    "ticker": "0857.HK"
+  },
+  {
+    "sector": "Verzekeringen & zorg",
+    "name": "UnitedHealth Group",
+    "ticker": "UNH"
+  },
+  {
+    "sector": "Verzekeringen & zorg",
+    "name": "Allianz",
+    "ticker": "ALV.DE"
+  },
+  {
+    "sector": "Verzekeringen & zorg",
+    "name": "Eli Lilly",
+    "ticker": "LLY"
+  },
+  {
+    "sector": "Cybersecurity",
+    "name": "Palo Alto Networks",
+    "ticker": "PANW"
+  },
+  {
+    "sector": "Cybersecurity",
+    "name": "CrowdStrike",
+    "ticker": "CRWD"
+  },
+  {
+    "sector": "Technologie",
+    "name": "Equinix",
+    "ticker": "EQIX"
+  },
+  {
+    "sector": "Technologie",
+    "name": "Vertiv",
+    "ticker": "VRT"
+  },
+  {
+    "sector": "Technologie",
+    "name": "IBM",
+    "ticker": "IBM"
+  },
+  {
+    "sector": "Technologie",
+    "name": "IonQ",
+    "ticker": "IONQ"
+  },
+  {
+    "sector": "Technologie",
+    "name": "ABB",
+    "ticker": "ABBN.SW"
+  },
+  {
+    "sector": "Technologie",
+    "name": "CATL",
+    "ticker": "300750.SZ"
+  },
+  {
+    "sector": "Grondstoffen",
+    "name": "BHP Group",
+    "ticker": "BHP"
+  },
+  {
+    "sector": "Grondstoffen",
+    "name": "Zijin Mining",
+    "ticker": "2899.HK"
+  },
+  {
+    "sector": "Grondstoffen",
+    "name": "Shin-Etsu Chemical",
+    "ticker": "4063.T"
+  },
+  {
+    "sector": "Water",
+    "name": "DuPont",
+    "ticker": "DD"
+  },
+  {
+    "sector": "Water",
+    "name": "Xylem",
+    "ticker": "XYL"
+  },
+  {
+    "sector": "Transport",
+    "name": "Maersk",
+    "ticker": "MAERSK-B.CO"
+  },
+  {
+    "sector": "Transport",
+    "name": "UPS",
+    "ticker": "UPS"
+  },
+  {
+    "sector": "Transport",
+    "name": "Uber",
+    "ticker": "UBER"
+  },
+  {
+    "sector": "Transport",
+    "name": "Frontline",
+    "ticker": "FRO"
+  }
+]
