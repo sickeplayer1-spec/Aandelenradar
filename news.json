@@ -1,7 +1,286 @@
 {
-  "updated_at": "2026-12-28T05:51:53.419845+00:00",
+  "updated_at": "2026-12-29T05:55:34.491340+00:00",
   "timezone": "Europe/Amsterdam",
   "items": [
+    {
+      "company": "CATL",
+      "ticker": "300750.SZ",
+      "sector": "Technologie",
+      "title": "China's Tinci Falls Despite Landing Long-Term Order for Lithium Battery Materials From CATL - Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVjIyLWUxZTc3RFhQZDlWbzh2elhPZUotaDVGYWduQkZDYko4ZllrTVY2WXJ5dVpPamNhQkNmNU55T044VTRMS1EwX0ttdTJmaXpTbDA0Y25KVXdyT3kwTzZkenZjNTA3bGxBWV8wWklWdlhWMFdBYVRJM19POVlyTkd5dWFvaTF3cmxaSm9UYmZqZ2JmVUVfNGVxM3JMWnMxYlZZMDI3QkNMRzAtQmJLQVFPby1xbkwxbnJYMGpTZXM?oc=5",
+      "date": "Tue, 29 Dec 2026 05:37:10 GMT",
+      "summary": "China's Tinci Falls Despite Landing Long-Term Order for Lithium Battery Materials From CATL    Yicai Global"
+    },
+    {
+      "company": "ABB",
+      "ticker": "ABBN.SW",
+      "sector": "Technologie",
+      "title": "Victory International Fund's ABB Ltd(XSWX:ABBN) Holding History - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjVhNDNOclJrTHVJRXpJeDlyU2VZa3M2N3djUUVXdGsxUXhrbWpBbFNlMnpQV1FDbjQ3Z2FPbWVETGNGdGtqQURKdTd1cjlENmVCTUM2dUk4Ri1RVlJ4UE90ZGFvc044eTJ6bkJLREVQMmhKUjhnWm01ZlNaTGtSZjYxVXp0X1pH?oc=5",
+      "date": "Tue, 29 Dec 2026 00:42:44 GMT",
+      "summary": "Victory International Fund's ABB Ltd(XSWX:ABBN) Holding History    GuruFocus"
+    },
+    {
+      "company": "IonQ",
+      "ticker": "IONQ",
+      "sector": "Technologie",
+      "title": "Why Is IONQ Stock Up After Hours? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHBxc0NINThnS25veUY2ODJLcmdQeFEzMTk2NFAxYjljY0RLWU5uTWx3RzNRUS1YNW92XzJUWlB1ZjRLcGgtM19tUFU4ZEQ4Q2N3SFVFOWp4d0lITW1fZlZJdTFxbENJRnh1ejEzQXg4ejVhU0YwbUpzLVY5R3Nycks3RUFJby0wcXVSd3Zn?oc=5",
+      "date": "Mon, 28 Dec 2026 23:34:58 GMT",
+      "summary": "Why Is IONQ Stock Up After Hours?    Yahoo Finance"
+    },
+    {
+      "company": "IonQ",
+      "ticker": "IONQ",
+      "sector": "Technologie",
+      "title": "Why is IONQ stock climbing today? - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZzU1ZTdDa1lhZHhLRlI4alQwc0E2alVvYlZGeUVzUDZ1VzZrSFNxWXZ0b0ZFWUVLRHpOd2VabjJfQlQxS1B5dERlci1keHBKRWpWaXJVSm9jbzZCdFZSc1Q5ejdaNVh0WTg2ZWZIcVplVV9FMEJGU0JreUl0Tk82UGc4NHdCRXJDeDBlZnR2RFhUeUtNc3ljZTZR?oc=5",
+      "date": "Mon, 28 Dec 2026 22:41:56 GMT",
+      "summary": "Why is IONQ stock climbing today?    Investing.com"
+    },
+    {
+      "company": "DuPont",
+      "ticker": "DD",
+      "sector": "Water",
+      "title": "DuPont de Nemours Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMUJqcXJENkd0MmtwelFjNU1scmVaWTE1aWhQMWwxU09vWUJqbGpzdmxHWUw1ODdTTFY4eGtUbENpX1ItZTdQN3hNNFZjdTdQYnprN1FBNG5hMW9TQzItekIyWkFwcDFFZFh0Y2xwenNDQTdSQWNMampmdU5iaFlUU0Q5aUVDX0ltaklpQ2tTbi1Zbmk2TjJGWkgzX1RBWXkwVE05YW1TendLNEtZb1FvSy1WdnRjOXYtRnFJMXZnaGdYQU9BTHZNZzRyTjQxVnBGSkI4T2JxN3JETlRnQnBaWmlUQ0hudw?oc=5",
+      "date": "Mon, 28 Dec 2026 22:07:00 GMT",
+      "summary": "DuPont de Nemours Inc. stock outperforms competitors on strong trading day    MarketWatch"
+    },
+    {
+      "company": "Eli Lilly",
+      "ticker": "LLY",
+      "sector": "Verzekeringen & zorg",
+      "title": "Eli Lilly Stock's 10-Year Win Streak: What History Says - Eli Lilly (NYSE:LLY) - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYWd4b0g2TGVQd3ptUDkwekdYYUxEb3B6UHJNUkRueTVoM1RWa25xZzFFRzVBaktydHR1QXJrNWNmWTh6cDJWNHd6aGdCalpMR3o5NWJaem1ZTC01ajB6NDFDSkM0aU1adlVZUDR6S1JxMl8wbjFlRkM1bWZoQ2Qwb0JvNFoxZl9LcnpGZTEzMU13T2o5UFlwV0NSNjZGVW4xRk0xeG9R?oc=5",
+      "date": "Mon, 28 Dec 2026 21:06:09 GMT",
+      "summary": "Eli Lilly Stock's 10-Year Win Streak: What History Says - Eli Lilly (NYSE:LLY)    Benzinga"
+    },
+    {
+      "company": "DuPont",
+      "ticker": "DD",
+      "sector": "Water",
+      "title": "Why Today’s Turbulent Stock Market Favors Fixed Income - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcHFxUEF1bURCQ1ZBZVlidEF6U0prQjNtQjR5NG4wT0JnUGFlU3RrbS04THhUTGFieEpxc2dpU2pwVVlTWFpuY0NfcWhkRjdzbmljWlI1a3FnX3FOcUFwSEVieWpZVnByYmdKZVY3Rk52bFBXOVRJdm8ya200cjZCNi1xWkNJUEFpQUNEci1pUmhqbVIwb2VJTHN3S3ZDdw?oc=5",
+      "date": "Mon, 28 Dec 2026 18:32:46 GMT",
+      "summary": "Why Today’s Turbulent Stock Market Favors Fixed Income    Barchart.com"
+    },
+    {
+      "company": "Maersk",
+      "ticker": "MAERSK-B.CO",
+      "sector": "Transport",
+      "title": "Tanger Med group takes 50% plus one share of Marsa Maroc in state port reshuffle - Container Management",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnRoTDVBaXZ5LVRBLXRhWUlXZlMtRmpMVzVDWnR6c2ZzSnBQRm94RnhIblhmYXdQV3FSamRXU1JUNjM2OVdkbHlRREpybWcxc3VnRDhJVzR3NFN1WlB1dDAyTkY2b0E3U0dGSnRwN0dkMS1MTGpBZkNNbFFIakVic0RqbWs1c0RvSHZ0ZGJTSXBNenlUUnZyWlpFVEl3RHdXcFZxX0pn?oc=5",
+      "date": "Mon, 28 Dec 2026 16:42:49 GMT",
+      "summary": "Tanger Med group takes 50% plus one share of Marsa Maroc in state port reshuffle    Container Management"
+    },
+    {
+      "company": "UnitedHealth Group",
+      "ticker": "UNH",
+      "sector": "Verzekeringen & zorg",
+      "title": "UnitedHealth Tries To Crash Buyout Of This Surgical Firm - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Fb2hCNXBEQUlpRkdQSDBYbDA5V3dtb0hHeTZmd25HMlMyeTh6S3hqdnI2dmxjTVhTTXk0Y0pIeU5VeTVhcEJRc3RXMGZMMHE3Y3hyeE1ZbjF6MmI3aWtwRUcxaHp0VXpacWh3cmhlcVBYVWx6RGpadXZQMA?oc=5",
+      "date": "Mon, 28 Dec 2026 16:25:00 GMT",
+      "summary": "UnitedHealth Tries To Crash Buyout Of This Surgical Firm    Investor's Business Daily"
+    },
+    {
+      "company": "Saudi Aramco",
+      "ticker": "2222.SR",
+      "sector": "Energie",
+      "title": "Aramco May Formalize Hormuz Shuttles Amid 2027 Supply Talks - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDRQOFZlZm42NnJrUEd5bUFxMGg5YWxJYU1teXFnSzluSjhlSHFER0ZQSzBIVHdsT1VGUXFqdkpZSklKTGtMWHdmRGpsRjVrT1plc2JtdnVZUkktNTVkTXV4VmYwNkNMb3V5a2E0WEhOQ2k2bERubkJRVGs0X3BBRFRoam1aMmxxU2doeFhRdlo?oc=5",
+      "date": "Mon, 28 Dec 2026 16:22:00 GMT",
+      "summary": "Aramco May Formalize Hormuz Shuttles Amid 2027 Supply Talks    Briefs Finance"
+    },
+    {
+      "company": "UnitedHealth Group",
+      "ticker": "UNH",
+      "sector": "Verzekeringen & zorg",
+      "title": "Surgery Partners says UnitedHealth bid could lead to superior offer - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOFlsX0I3MWkzX1VhZDN3eU9LVlRSTmhJSVp0X1dMZkRDQUh2cXctOTUwYWVOZ3BSa2g0RjBSMzEwTS1MdWItLVU4MkpWMFBiM0JoM1daekdTQnNVVTgyMWYzNXJuRVBPVTlTQW1yem5zOG9PbjRSOFdZaUI1S0JxSWlUaldTSGM2OHlFNG01dU5kcVpFekJHUFhST0tMb3hQNXVGc21ONjdYd2xBVlhxanBxSTE0UHVsRmozSg?oc=5",
+      "date": "Mon, 28 Dec 2026 16:02:53 GMT",
+      "summary": "Surgery Partners says UnitedHealth bid could lead to superior offer    Reuters"
+    },
+    {
+      "company": "Uber",
+      "ticker": "UBER",
+      "sector": "Transport",
+      "title": "Waymo’s Last Valuation Now Matches All of Uber. Time to Buy Uber Stock? - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzFxUy1TNFI2UjFvek9TQnRHd3dJNDJuM3hid1lWb05YclU4U3YxRWJEaUpucFBmQUl1dTNkM0xFSUZXMXQzZ1dzVXlXSDdIRFhIZnpRbFZobEpWZnhoMWpkUmhKSlk3QTAxYzFSM2FJTlJCdUJsaGtnYktEdFlWM3JUY050TmI2Z2Yzdzc0S3NGTUxtNU9RdE5CQUxlSDd0WmpLd3NZN0doVUliSnI1cTNR?oc=5",
+      "date": "Mon, 28 Dec 2026 15:38:00 GMT",
+      "summary": "Waymo’s Last Valuation Now Matches All of Uber. Time to Buy Uber Stock?    24/7 Wall St."
+    },
+    {
+      "company": "Saudi Aramco",
+      "ticker": "2222.SR",
+      "sector": "Energie",
+      "title": "Price Shock Is Boon for Oil Stocks, Curse for Renewables - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ2NGMEpDUGtBOVUtTGVKdmdzdkRuZ2JCNnEwczNpNkdCeVB0bDNlYzdPNk11djZXalljaS1GMTlheXpoRlRQWHJiOXNHaDhRNU5zYndJQkJJRWNZLUtjakdBUk5CS1p6OGtvZ2ctZUFxYWtJUkxKbkJPNEM1ZnJqU3VVVHZQY3VQSHZueHVoMA?oc=5",
+      "date": "Mon, 28 Dec 2026 15:21:30 GMT",
+      "summary": "Price Shock Is Boon for Oil Stocks, Curse for Renewables    EnergyNow.com"
+    },
+    {
+      "company": "IonQ",
+      "ticker": "IONQ",
+      "sector": "Technologie",
+      "title": "Why is IONQ stock sliding today? - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU0hWdGc5c2F3dXJHdGhHRTJzN0U3Q0NNUmZKUUFEeThrV3B6cjNkVWVrcGhXUmlnWEJMZWpQdnp0LWF5NmtCcEh5eW91bW5xSTdKUE1pWGlRVDI3T0Npc3g0NGdwb1EyVjZGdENfVzVVSmlCV0VMNndKTm1NOU95SWZzYTAzTGlrTC1FdnF2dWR2QUlyblJFcw?oc=5",
+      "date": "Mon, 28 Dec 2026 15:06:52 GMT",
+      "summary": "Why is IONQ stock sliding today?    Investing.com"
+    },
+    {
+      "company": "UnitedHealth Group",
+      "ticker": "UNH",
+      "sector": "Verzekeringen & zorg",
+      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObThhdWZWWE42cTlZYzFRdE9mbVQzc05BXzBCQXppWFlqZXBxSDg5M3dmcmtjdEhMYlIwQkE3RFh2dktzb0hkRE1rbGRoMjNjSXpvbFNZOEhxazd4dXp6RGw2dXdtU2tCS0dLd1JwTV9WYkFYTndFNnlBQ3FBeXNaV2lwLVlrZXpLLUpndzhxTS00ZXZzTmxfUmlpUVNrNmNhMVA1N09yZlJlV2d3YXRpMlNQbm1Ja3JsemtaYjdn?oc=5",
+      "date": "Mon, 28 Dec 2026 14:52:00 GMT",
+      "summary": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group    WSJ"
+    },
+    {
+      "company": "Vertiv",
+      "ticker": "VRT",
+      "sector": "Technologie",
+      "title": "Vertiv Stock Has Been Cut in Half Since May While Its Orders Doubled. Buy the Dip? - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdXM0N1dlRDZGQTgzczhxa0lNOTJyV2tDRGhJUF81dk9XUkZVS0V5M3ljQUVBTzU1b1ZKZmZudkhabDRCR0Y5Mm5qbnVxdjZCc3dIYTRTbW8tY1V2ZVNkeTEyNkhlMWNUSUNoWUJ0UWwtRE9UYnVOeGVyU0VULUNzYk1MYmc4RlhXVlQ4bHBRaUkzWFBraTZMQnRNVFJQZ1YwUFAzT25TekZMekVtaVdtWEdlYm9NdHVWVWJ4Q3RvOHJnUQ?oc=5",
+      "date": "Mon, 28 Dec 2026 14:22:00 GMT",
+      "summary": "Vertiv Stock Has Been Cut in Half Since May While Its Orders Doubled. Buy the Dip?    24/7 Wall St."
+    },
+    {
+      "company": "Eli Lilly",
+      "ticker": "LLY",
+      "sector": "Verzekeringen & zorg",
+      "title": "Eli Lilly is Up 25%, With 25 Buys and 2 Sells, and a $1,530+ Consensus Target - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHdwOG9nU0NjNk5vVHY4Z2I1Q1pscFJ0a2hjWTlSSWxHUUdoMzhsRnhVLXNYTTEtNDYtc0hKQkRib05qQlYySVRXQVozTXZfYU9WOEtnUzZVdnUzLTE4MjBQM1pwNXRyQzNYeFhyOWFKdnJTZlU3amIxdFRZbnRaN01GU1hfT0Jod2pQQ0R3?oc=5",
+      "date": "Mon, 28 Dec 2026 14:03:32 GMT",
+      "summary": "Eli Lilly is Up 25%, With 25 Buys and 2 Sells, and a $1,530+ Consensus Target    Yahoo Finance"
+    },
+    {
+      "company": "Eli Lilly",
+      "ticker": "LLY",
+      "sector": "Verzekeringen & zorg",
+      "title": "Eli Lilly is Up 25%, With 25 Buys and 2 Sells, and a $1,530+ Consensus Target - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ3NsNUZob0hMWkViSFE5SlpoamdWalBxdnRDUzF3Mk80ai1felpXYS00bEJMNWVYdjRlUG1QRzBoaExVak5FMTg4cDhTZ2Z3b3I3SERqMERvYVVtQ3JiSGFpUzZEaUVHSTZyNlZwRUJMRnFJRjJzZ0xwV1VpWHRvN0c0TkdkTG9QdDdZR2haLWFxSVExNDlnaTVSbmlUWjR3N25yU0tpTmdrY0F3SWJFMnhwa05KQQ?oc=5",
+      "date": "Mon, 28 Dec 2026 14:03:00 GMT",
+      "summary": "Eli Lilly is Up 25%, With 25 Buys and 2 Sells, and a $1,530+ Consensus Target    24/7 Wall St."
+    },
+    {
+      "company": "Allianz",
+      "ticker": "ALV.DE",
+      "sector": "Verzekeringen & zorg",
+      "title": "Q3 2026 Allianz SE Media Conference Call Transcript - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YWHNDSUVHQ3JGTlo1c3Z4Y2F5anYwUVRRejhrbi0tYm5wQ3U1SWdjWTFxOUtyLVJXMjBFNnBWSW5zVjd0cC04bWFMaEhxbERIVWZidVhRR2FMYWI4SmFDNXdleC1nWnpEOW9Mag?oc=5",
+      "date": "Mon, 28 Dec 2026 13:59:16 GMT",
+      "summary": "Q3 2026 Allianz SE Media Conference Call Transcript    GuruFocus"
+    },
+    {
+      "company": "ExxonMobil",
+      "ticker": "XOM",
+      "sector": "Energie",
+      "title": "Is ExxonMobil Stock A Good Long-Term Investment? - Trefis",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFhSVEJidk1xeVFYS2NvaGRDVjVaR09yeGVyVzExYncxSVRFSFN6MFBRMzlwaHFUaFl2SUtYc3kwS0p3N3dlOGNMNlhGZHNqS3plamdSdlVaX0ZIZ3dDaUxwbUFzMlhSemgzcUhSa2JEQ1BVZU9tbUNUWmFzZGxDMGdsVFlMTEt3d2VmLWlLR1pMLXB5SjhhTzlzWVRUb2txYWhMNVFLdXZ6UTg?oc=5",
+      "date": "Mon, 28 Dec 2026 13:24:37 GMT",
+      "summary": "Is ExxonMobil Stock A Good Long-Term Investment?    Trefis"
+    },
+    {
+      "company": "CATL",
+      "ticker": "300750.SZ",
+      "sector": "Technologie",
+      "title": "CATL lines up 2.25 million tonnes of Tinci battery electrolyte - GlobalChinaEV",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNzViVkwxT2FJQmFrWTJPR2lfWXFTMW9mNm1SQkNDYTFUZ3lVUWlIVVVZeFNvU0g5N1RJYWFGZ0lyM0cyVklNcEg5M3JFTjhfV2ptUUlrZy0tQ09pS0dodkRRQTY3ZktaNFBzSWZNenc5TXZIdlhKVjc5dWFybW45Zy1Va3VsS3FSaV9kM3ZTNENrT09kMTd3WVI4RzVoQQ?oc=5",
+      "date": "Mon, 28 Dec 2026 13:19:13 GMT",
+      "summary": "CATL lines up 2.25 million tonnes of Tinci battery electrolyte    GlobalChinaEV"
+    },
+    {
+      "company": "CATL",
+      "ticker": "300750.SZ",
+      "sector": "Technologie",
+      "title": "'Deeply Alarmed': Trump Administration Slams Ford's Deal With Chinese Battery Company - InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DVTc3VThFMGJEbVhlVDNQWHZkWDBDdkZhMkdRMEtkYjVIZHM4cWQ3bjVqN1NLQ09kUGF5ZDlXaEVqSXI5clZONl9Ob25EYkp1b0htRHdiMDQ2RzN3WUw4TTRWSFJBZGx1UHY3RHhhWlVFMnowSzRYTXZITQ?oc=5",
+      "date": "Mon, 28 Dec 2026 12:25:27 GMT",
+      "summary": "'Deeply Alarmed': Trump Administration Slams Ford's Deal With Chinese Battery Company    InsideEVs"
+    },
+    {
+      "company": "Uber",
+      "ticker": "UBER",
+      "sector": "Transport",
+      "title": "Uber Stock’s Biggest Risk Is Drivers, Not Riders - Trefis",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR1ZMZ1BXWG9LM1BLTFhKQmhWWW03am40SHgtV21lck1wdFktRHYyandfdU9lWmtWWlQtWmE1dVB3Y2YySU5sTnFJa0tQU3d5NHZkWGFLa0ozX1VmNkx6NXNvWXpXdnRaNTlDYU1qb0hhX2E1NUpWVUVsWE0wOVRHS1FXaXo0a3V0cXBXczloenFFVnZXLVJkUWQ4MWpMZFhkTEc1MUN4MklwcFhG?oc=5",
+      "date": "Mon, 28 Dec 2026 12:03:19 GMT",
+      "summary": "Uber Stock’s Biggest Risk Is Drivers, Not Riders    Trefis"
+    },
+    {
+      "company": "IBM",
+      "ticker": "IBM",
+      "sector": "Technologie",
+      "title": "IBM Corp(IBM) Stock Price Today | Quotes & News - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOVmJ5aTFtVHFYVktGRWdTeTBjZ0NZYnFlc0c2d1pyS1ZEMFVMR0FWRUVERkRfVlFNZlBwVHhRNWFvS2F1X1ZKVGFMZld4U0F6ZHVteVMtdnhSTUEzR0lLME9wQ19KV1V0UUNvUm9UbG9FSFBDZk55eG9DQUY4Z1gwdVl0bl9aMmQ0MDJ0OXlac0otR3RNNEFXNmgtRzg4SUxHR2tZYzFXY3VzR2k0bDZzTUtPdmZXU2N3ZW1xNzVnZDZtaTRpMDdTTFBObXRtbkhwenF4SzF3S2ZDaVRQRUF6RDhiR3J3NDRpVXhsTjdRM1U3bExlQzN0T19IRkdiOWpEbGZfdUhEVzJzQXgyTUtOY0NHQWZ6R2R6cVBIaFJWVHI1c3pxR053NGstNmJXUlluN0xISjZzNUxEWjJHSFo3SWY3Z2lxUE5RenVfT21wSEFoNlV5RC1yZ2J0VVRmSDJnTERsZVBZU29yNDJRbm1IaFAwTi1tYjJQNnFydTdRWDl1Vm5VQ3FMQ2Q0ZzVkaDhlc1V0NkpWZTczSWRUbGU0Z29aVWNUUzJrclU2RFd5OWRSRDA?oc=5",
+      "date": "Mon, 28 Dec 2026 11:26:44 GMT",
+      "summary": "IBM Corp(IBM) Stock Price Today | Quotes & News    Moomoo"
+    },
+    {
+      "company": "Allianz",
+      "ticker": "ALV.DE",
+      "sector": "Verzekeringen & zorg",
+      "title": "Allianz Fonds Japan I (DI7F.MU) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MLUh4cEhGc2lUcmJ0cHNqT1FnaXRUTmtBME1fYWF4TnFZNjE4Zl9laGIyUFBsOUcya2dtdThzVEJYTm1WdWpOU051cFphdnpzYnZYNjMzbVJaM0tFUFZKanZTWQ?oc=5",
+      "date": "Mon, 28 Dec 2026 10:17:35 GMT",
+      "summary": "Allianz Fonds Japan I (DI7F.MU) Stock Forum & Discussion - Yahoo Finance    Yahoo! Finance Canada"
+    },
+    {
+      "company": "Maersk",
+      "ticker": "MAERSK-B.CO",
+      "sector": "Transport",
+      "title": "MSC's Operating Capacity Reaches 7.56 Million TEU, Exceeding Maersk and Hapag-Lloyd Combined - imarinenews.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIUElPVFllcUh1OGVMMmNZdHA4bVpWeFpQTWswUlhWSUhEYU8wU2x4LXA5OXgtME9nanJmbnF6TGRydlRWWURKOHBSU2pZRFE?oc=5",
+      "date": "Mon, 28 Dec 2026 09:55:10 GMT",
+      "summary": "MSC's Operating Capacity Reaches 7.56 Million TEU, Exceeding Maersk and Hapag-Lloyd Combined    imarinenews.com"
+    },
+    {
+      "company": "IBM",
+      "ticker": "IBM",
+      "sector": "Technologie",
+      "title": "IBM Stock Is Priced For Debt, Not Decline - Trefis",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVlFUkRQdWo0bDBBUHUxVzRtSzc0SEh5MUFrc1lpNDBwT2ZMSzVkV2p6QTU4Q2lZbnlmNjIxOFlINllaNW9RQ1k3clJYZEhNVUQwXzVPdXhaUmQ0QzFWRG1kWHRqUmFwS3VIMHRFanlyTW5nM1JMeVY2ZUtReHUzU1FXdUlLX0VfS0tERk1NcDVpenVDZ3lYMDNLQk9HZEZjS3c?oc=5",
+      "date": "Mon, 28 Dec 2026 08:50:11 GMT",
+      "summary": "IBM Stock Is Priced For Debt, Not Decline    Trefis"
+    },
+    {
+      "company": "Zijin Mining",
+      "ticker": "2899.HK",
+      "sector": "Grondstoffen",
+      "title": "Zijin Mining stock: Serbian unit convicted in pollution case - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmFrWDVhaFBLUkIxd1Q1Q29RUzJqbTVkWHFNUUl2aXRfODhDVnloU1lxODFOT20tRk9LVklQQlhxclZuMDJ5M2FRelVLNFprSzU1cEhoZ3pHblF5SjN0TlNDcmloWFcwZHdKX2xydEo0RWRSVVVXd1hYbDhWa1Jsb1ZXRWpUUC1BVDg0UHhEZENpd21VVDRhTW1VVHRqSW9XWnBIeWNPM0daeWM1a2FPbE1Td01Ia1dBeGs5czN4TQ?oc=5",
+      "date": "Mon, 28 Dec 2026 08:30:02 GMT",
+      "summary": "Zijin Mining stock: Serbian unit convicted in pollution case    AD HOC NEWS"
+    },
+    {
+      "company": "DuPont",
+      "ticker": "DD",
+      "sector": "Water",
+      "title": "Is Hasbro Stock Outperforming the Nasdaq? - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGtkalFBakZ0UXlkN3ZhbTRydHBHRTZYT2Vzd2FiOGp0THVVcF9nUGd4LW5xSm1rdVZ0MXBQM0s3RzN1eTFHcGs0N3AyUVE3dXpSNE1vYnZ6d2J2cHNTSzNCNUJEZXRWMlJuc2F0WVU0OEo1dU9NU3BtZWxFOUVTWFBrYnhUQUp2NzJnaw?oc=5",
+      "date": "Mon, 28 Dec 2026 08:15:19 GMT",
+      "summary": "Is Hasbro Stock Outperforming the Nasdaq?    Barchart.com"
+    },
+    {
+      "company": "Xylem",
+      "ticker": "XYL",
+      "sector": "Water",
+      "title": "Evoqua Water - Industrial Water Treatment - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00cXNZbV84clo0N1lWM09iZWQxT1BKVmJrYVdrSG5IR21CTDk5bEYtQTVSTENGNUFYT29TaHZUalFtZ2VBYzBF?oc=5",
+      "date": "Mon, 28 Dec 2026 05:21:41 GMT",
+      "summary": "Evoqua Water - Industrial Water Treatment    yespress.io"
+    },
+    {
+      "company": "Equinix",
+      "ticker": "EQIX",
+      "sector": "Technologie",
+      "title": "Equinix Stock And Other AI Data Center Names Facing Higher Rate Pressure - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOThTLW1zRTVja2pkaTRoTC1pMW9rTEVOS2JhRnVxNTBzRFhURmVwQWhTNTc3eGdVVTFndlhMV0p2bnI3QWlydm1BZnlkRDdZT3RJVmltcUtfSlJoN1UxV19wMFMwMGdlZXRkVnJfUHlpUlNNOTFvdnE3R0pwN3dILUFRUDdZLUo0Z2FZMkRiYjdTbXlyNk9J?oc=5",
+      "date": "Mon, 28 Dec 2026 05:09:00 GMT",
+      "summary": "Equinix Stock And Other AI Data Center Names Facing Higher Rate Pressure    Yahoo Finance"
+    },
     {
       "company": "ABB",
       "ticker": "ABBN.SW",
@@ -19,6 +298,15 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHI5N2hHQno5TG9CSGE4eGFBTDViSUVfSUFoRjdjdnhJZnhFMjlnVkZxQ2JMS0Y5YXpkaUdlczV4TVZWSVBKdlRhNnRvLUNnN0dSeUxBam1ZMzZmODZrNTVaUGd3SERZcG54c0swbmhiWkpzNDN0Qm1EMS00ZWl4a1ZOYzZvSGtyZzAzeXdqSWxOWUtLTXA2ZXA2V0c0ZHpGOUJKcUE5YmZyNVpfVmhFSE1tS1lfeDEtbXNlYURMcw?oc=5",
       "date": "Mon, 28 Dec 2026 03:32:00 GMT",
       "summary": "FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026. Here's the One I Think Looks Better for 2027.    Nasdaq"
+    },
+    {
+      "company": "Equinix",
+      "ticker": "EQIX",
+      "sector": "Technologie",
+      "title": "Nvidia And 3 US AI Data Center Stocks For Investors Watching Infrastructure Spending - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWVtSTRlcW4tUklPYW9xTWwzS0FZd1pZdWttTjRoelVMRUFiQTlZN1hFa3l1djZFcVY4VjFKN2tSaWhfM3hiSFZaOWI4VHp6NDJJNUhTbHBabXROMFA3VGE4bVdjR3BRYUE2NWp5U0p1eXdneWNyOWtpdEM2dkNRTDBoYmtMU2VuZ0szQkRFVzRXUlhkbU5rQklWVHgzaU9obng4UkFEd3pvTDhOUG1XWmpXbEl6NFV4dlgydFJsa3NQOWd0cWtxRQ?oc=5",
+      "date": "Mon, 28 Dec 2026 03:10:15 GMT",
+      "summary": "Nvidia And 3 US AI Data Center Stocks For Investors Watching Infrastructure Spending    Simply Wall St"
     },
     {
       "company": "IBM",
@@ -39,6 +327,24 @@
       "summary": "PetroChina to Absorb Four Wholly Owned Subsidiaries    marketscreener.com"
     },
     {
+      "company": "ABB",
+      "ticker": "ABBN.SW",
+      "sector": "Technologie",
+      "title": "Six Stocks To Buy: Exide Industries, ABB India, Aether Industries, FirstCry & More - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMHdybkNSTEhodExqNUtFOHpXcWM0Z3lidnZyN1VpWk8zLS1OdHVMMmNKanFrUWlQVnhYbHhMYVg2UDVHVHloa3BrNmxzSkJIZjFEdHd0d1ZYQ2JYWUJHYVRxQlc2QkxXX0dQS0thQlg0M3FTaWN0a1ppVncwQW9FdWU0N0Nyc0RmZEx4SlRlZDk1RmJhc1c5UkxLeUNMOWtVTWlCUzluZFk4V3FlZlFkWm5Fc2xIZ0JqV0QyOdIBxAFBVV95cUxQYmNBRmhJTFN2c2dZejB4eXVSNm14SWFpTHpNVGI5VF85VGVwd0k3N0NnZktmU2thcGZycHV0bndCSjZ4TzF5bUNPSFZzS0tXOEtldFd4UHBST1libW1TSEhGUkp3eUFOS1RXTmJRZF9sSUlKNjVyLTUxaDU3eGROYi0wUVNrTFFUZW5Fd3RQWHRlU2VQNURrX3Q5cTkzaENUYnFQLTE0SEdsYWhQMDZMX2pHQUFhODlhUVZBZ0JhUjlMZWpz?oc=5",
+      "date": "Sun, 27 Dec 2026 23:30:01 GMT",
+      "summary": "Six Stocks To Buy: Exide Industries, ABB India, Aether Industries, FirstCry & More    NDTV Profit"
+    },
+    {
+      "company": "CrowdStrike",
+      "ticker": "CRWD",
+      "sector": "Cybersecurity",
+      "title": "CRWD Stock Quote Price and Forecast - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xZE5TVjR3TmhUdHhOcl9ibU1ieUpfd05kR0U3UU1qV1I0amtKNWZFUV9EYy1kMGE5elAtWlpfYVRLYXBEcHBZeGRHV1J5LUJr?oc=5",
+      "date": "Sun, 27 Dec 2026 20:13:12 GMT",
+      "summary": "CRWD Stock Quote Price and Forecast    CNN"
+    },
+    {
       "company": "CrowdStrike",
       "ticker": "CRWD",
       "sector": "Cybersecurity",
@@ -57,13 +363,13 @@
       "summary": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market    Barron's"
     },
     {
-      "company": "CATL",
-      "ticker": "300750.SZ",
-      "sector": "Technologie",
-      "title": "'Deeply Alarmed': Trump Administration Slams Ford's Deal With Chinese Battery Company - InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DVTc3VThFMGJEbVhlVDNQWHZkWDBDdkZhMkdRMEtkYjVIZHM4cWQ3bjVqN1NLQ09kUGF5ZDlXaEVqSXI5clZONl9Ob25EYkp1b0htRHdiMDQ2RzN3WUw4TTRWSFJBZGx1UHY3RHhhWlVFMnowSzRYTXZITQ?oc=5",
-      "date": "Sun, 27 Dec 2026 15:41:15 GMT",
-      "summary": "'Deeply Alarmed': Trump Administration Slams Ford's Deal With Chinese Battery Company    InsideEVs"
+      "company": "Frontline",
+      "ticker": "FRO",
+      "sector": "Transport",
+      "title": "Frontline CEO and CFO Exercise 20,174 and 28,532 Synthetic Options - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNVIxY1dEOHc4cWJ5QkhRdW1GazdDck5BSGtsdkZWRTFIVTlhUjB6NTdRZUMtR0NhN1dOV1VFQ1o3TWRuOXRRVG5wLVdrbUdoZzlSMHlIdHNnS0YwdFNHemJMajUyeFpJRFpPVWo1dTZHb3M4V3VSNWVhUnhKb0dFakRVRFFoV2hEQUpLa1JHNnVuVWlJR1pDaTVOV1hkbWRfY0FTMmtCX1dRcFcyMTZ1UmEyM0gwRzQ?oc=5",
+      "date": "Sun, 27 Dec 2026 17:02:29 GMT",
+      "summary": "Frontline CEO and CFO Exercise 20,174 and 28,532 Synthetic Options    TipRanks"
     },
     {
       "company": "PetroChina",
@@ -97,8 +403,8 @@
       "ticker": "UBER",
       "sector": "Transport",
       "title": "Billionaire Bill Ackman's Largest Outside Holding Is Uber Stock. Here's Why. - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaVA1NnNSdUlFTVMwR3lQdkhoVkRidmFmTE5QbklsbGNNY3RPTGJ0NlFzaXQwcFRzYkNQMlVWWDBEVF9WUThLUlBVMUFhcXFROFhNNEFCczJLVDYyVHVlQ3ZzWmJuSE9Wd2JuczZndHQ5cjFaZjFNdXJBMmg4bzEzWG1xVEl0NjhUWFdpc0V1TGs5dFZTUzNoelU0eXRxMUV0X0FCYVYwd2JQUTk2OVZKbWNjcTVXdkFIMFVGbTFMWVRBVml2UjJtb21LLXY0bVFZNUdLNlU0TjhlcDFuWjNqSWJzVWMxemVZLXZQY05zWlZaX0k?oc=5",
-      "date": "Sun, 27 Dec 2026 13:50:22 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZUJqNXlodEpROW9tZUpMalBQcGtIc19OQmg4VDlDMzM1TUtrWnZtemlrUkxDRVRCNFV3ZV9JenpNSWR3YWtINUlDb0tZb1RBSERJS0REVi1WS1plc1FLTmZ2NUxlMWczdEN6YzBfMl9UN1N3dnk5emY2MlhDQ09NUmdjd1BBdk1zOUliT1JOMHluTWdtdmpzQlgzeko4aFNsdkc5Ui16YWxyVEtpLTFzZHJneVN2QzF1anJoTHVjU2Z1QlFfWnMwaVV4WTlCV3hDTUljS2JlaFUycFBneGd6M3A2TXJMOTljeHVhNUhBZk9UOVE?oc=5",
+      "date": "Sun, 27 Dec 2026 13:53:33 GMT",
       "summary": "Billionaire Bill Ackman's Largest Outside Holding Is Uber Stock. Here's Why.    The Globe and Mail"
     },
     {
@@ -111,13 +417,13 @@
       "summary": "Gulf Stocks Fall As Regional Tensions Continue    Finimize"
     },
     {
-      "company": "UnitedHealth Group",
-      "ticker": "UNH",
-      "sector": "Verzekeringen & zorg",
-      "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027 - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGc3dzVSMUpaQ2lXeVU0UUxKb2c2bHI5RVZNSXpIdnJlQUdJUXhVS0JCamtqUEM4dXJKN0tDdkthdGJTc0pHdC1DaFdZY1ViNFRLNWw2dlNubkt3YlM3M1ZzUmFlMzNYem1UWWg0VXRkRE5WYkM4SEhUVUF5N1J1d1pmRFpqWVRjUkZPWE40a3lELWxoRlIyTDJTcjZBY01EOTZJNjV2dlJxQzdpTlcxcEpNcXJ1RllZQzQ2NjQ3a2RXeXBzZzcxbFVvWUtUbnBNVE9Ebkp3?oc=5",
-      "date": "Sun, 27 Dec 2026 10:46:50 GMT",
-      "summary": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027    The Globe and Mail"
+      "company": "Uber",
+      "ticker": "UBER",
+      "sector": "Transport",
+      "title": "Uber: How It Can Still Win In A Robotaxis World (Rating Upgrade) (NYSE:UBER) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVk1GS2Qyb2tPT1k1eFhEUXJMWGRFdGdLRUhwU1BCZk4tZHFyMWw3MnZQc0tOU2U1WGkxREhWZnBsb2JwYU44SVczWkJUeU9INjJfME5JaWZ6RnN3UGI4NGRXZ2wzVHBWbEhCQXMyWEpHZngyTkVQVU8wVXgxN0FSQk1oVTQtcUFJOVpjQ0VpNEo?oc=5",
+      "date": "Sun, 27 Dec 2026 12:23:36 GMT",
+      "summary": "Uber: How It Can Still Win In A Robotaxis World (Rating Upgrade) (NYSE:UBER)    Seeking Alpha"
     },
     {
       "company": "Xylem",
@@ -129,6 +435,15 @@
       "summary": "Why Xylem (XYL) Fell Even As Profit Rose    Simply Wall St"
     },
     {
+      "company": "CATL",
+      "ticker": "300750.SZ",
+      "sector": "Technologie",
+      "title": "CATL Stock And 2 Battery And Grid Equipment Picks For Electrification Growth - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWjB3ZXZLSXc4VDNFTFF0SjUxb3NlaXdaOWpuNHlwVjVRdmxrMkJ2MVg3UUxoZ2puS19xZk40amdBam9BU2FWa3pud0Vxa0V6OWNzMjgzV1JTYmRHT09BaThvQ0ljSlN4ZGpzeDhLNUJwczVOSkF6MFEyTVVtYnZ4ZWQ4VXFqcFNtM0E?oc=5",
+      "date": "Sun, 27 Dec 2026 01:06:00 GMT",
+      "summary": "CATL Stock And 2 Battery And Grid Equipment Picks For Electrification Growth    Yahoo Finance"
+    },
+    {
       "company": "Allianz",
       "ticker": "ALV.DE",
       "sector": "Verzekeringen & zorg",
@@ -136,6 +451,15 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jRWE4eUhWcFdCTFdaUUY3RHRocVVNc3p6SFMwMVRPeHBJLUlyekNtSi1zUVpzQThlcWxGQ3lmekJqSW1pc1ZqMVV2QUpFWkFzU0g3aUhzRk5sSHRNYURIMFFQS0lKZ2NKcksw?oc=5",
       "date": "Sun, 27 Dec 2026 00:35:35 GMT",
       "summary": "Allianz US High Yield RT (H2-CHF) (0P0001I30Z.SW) Stock Forum & Discussion - Yahoo Finance    Yahoo! Finance Canada"
+    },
+    {
+      "company": "CATL",
+      "ticker": "300750.SZ",
+      "sector": "Technologie",
+      "title": "CATL Stock And 2 Clean Energy Equipment Picks For Energy Security Screens - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONi0xb0VjbDIyRy1jb21SWTB3YXd4ZlBEVTMwNGxTbXdlT1UtSXdtdGx4UkNKbHBYSEU4V25veFJlNVl1Ry1BbkEtbHRqOW5KSUdtc193ZFNVdUlJM1RjUUVCMEp3VXpnRXlpZlpNMWkzUllLZWhFOTQxXzBFVGUwb2MtaEx0SXpSdWNGVS1Ha29jeHhEZXpxdkxWcXRjVU1ROVpKLTVkSHFwVUFaRXhvMmI3OXloYUFWeWRsX2xRWjNoZS1MZksxYjF6Y2JhNGtHV05SNWN6blM2NkRXUEcyZkhBZE9XZ9IB6wFBVV95cUxQM3RJXzdMcjF5ck41Q28tdFFyQjN5RDdncTdzRWNDT1I0OXZGS3NDWk9wb2RsVFMwVEFmODRITU5fNGs4RVpGcUMwVENRbnpzaXdfQzZaZ2lxS1dMbDcxT29BTUZOUTVWdWgwaVo5elRIdlNWUDFkT0hGZEFITkFyWkxQY0VTWnJYTDR5UHdVdWtRazV6ZnpoODJVMjg5VEkxVm15TlJndUVnaEhUak9jSEhoTERhR1NUODdEMGF2Z0hCLTdZYkQ2blQ2MG5iSllHVzNNQXRRbjFIamxNSnRJc2RZVXNRSHZYU3I4?oc=5",
+      "date": "Sun, 27 Dec 2026 00:14:34 GMT",
+      "summary": "CATL Stock And 2 Clean Energy Equipment Picks For Energy Security Screens    Simply Wall St"
     },
     {
       "company": "Uber",
@@ -190,6 +514,15 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVHhRUkxzLWpZVXlNRlJJc09jbmpGSlV5Yks4YzhteUJuVGF6TnVNTko1Qm93aEFtNXJsSk9rTGlabU9IanE4NUw3R2k2OWZnV1FTeVpyZXlGb2FXRTEyWUozNVZTbUd4V1Rma1BZb2hkQ0UzTzhERGtyU1pKQU9PbFdFa2huTFNiTklUMkJhVnZxZ1ltV19RT1Brc1U0akxGOEN0WURubC12U055d2RBczFZVmQ?oc=5",
       "date": "Sat, 26 Dec 2026 17:12:02 GMT",
       "summary": "Uber Stock Is Near a 52-Week Low. Are Robotaxis the Reason for the Worry?    The Motley Fool"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "ticker": "PANW",
+      "sector": "Cybersecurity",
+      "title": "Palo Alto Networks Stock and 2 Security Names in the Post Quantum Spending Shift - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUFQRi1iT1FmY0VsM20tQ3dfdUF2NkZxMzJtd0hlNW5zMXU2eWotNTEwWXE5ZHhNVmRCZVJXVUtJTnpVQUxIa3JYNHNJMW1qMmJKWTk3bEhneVZOdFQ0QjkxalhidW5qYUpTSzltZzVPTGN0WGhqdXRPb3ZIU1N6NkNyWVllcExqVVdfRlNSUkxzRzJpdkE?oc=5",
+      "date": "Sat, 26 Dec 2026 17:08:47 GMT",
+      "summary": "Palo Alto Networks Stock and 2 Security Names in the Post Quantum Spending Shift    Yahoo Finance"
     },
     {
       "company": "CrowdStrike",
@@ -273,40 +606,22 @@
       "summary": "Xylem (XYL) Stock Could Be 41% Undervalued On Future Cash Flow    Simply Wall St"
     },
     {
-      "company": "CATL",
-      "ticker": "300750.SZ",
-      "sector": "Technologie",
-      "title": "China's CATL Plunges 12% in A-Shares; Management Says 2027 Demand Still Worth Anticipating - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GZVVoRUpPLWJiMFBGQXZiWmE3bDNCWUtLSWNuSE83VERkdWJEQTl4VXVaU3ZYNzJJdGxJZWRiaUlKMHZlQUZ1WV9GVGtaZXNieExYbGlUZ0JWOXdZcTNtUlVEaEdaOG4yeTN4T2dnSng3SF93QVE?oc=5",
-      "date": "Fri, 25 Dec 2026 21:10:36 GMT",
-      "summary": "China's CATL Plunges 12% in A-Shares; Management Says 2027 Demand Still Worth Anticipating    BigGo Finance"
-    },
-    {
-      "company": "DuPont",
-      "ticker": "DD",
-      "sector": "Water",
-      "title": "DuPont de Nemours, Inc. (DD) stock price, news, quote and history - Yahoo Finance Australia",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DTndoSnowbXZEaXFkenNlYklNSUE5TG9jcV9hb3lfUW81WDJud1dvaDJBc3dJdGR6ZVROUHl2dkE4VUVUWEY2ZGdwNllWVzA?oc=5",
-      "date": "Fri, 25 Dec 2026 20:33:18 GMT",
-      "summary": "DuPont de Nemours, Inc. (DD) stock price, news, quote and history    Yahoo Finance Australia"
-    },
-    {
-      "company": "IonQ",
-      "ticker": "IONQ",
-      "sector": "Technologie",
-      "title": "IonQ, Inc. (IONQ) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wWjBzZlZpWXIzLWV6VnlfVkM3dVZYMzJzSG1zbU9KQ1VmS3lMbE9xVUlRQm42Si1NZE5KODJXYUVJaExDWjV5YzZ5MklXRzBZTUE?oc=5",
-      "date": "Fri, 25 Dec 2026 18:01:28 GMT",
-      "summary": "IonQ, Inc. (IONQ) Stock Price, News, Quote & History    Yahoo! Finance Canada"
-    },
-    {
-      "company": "Saudi Aramco",
-      "ticker": "2222.SR",
+      "company": "ExxonMobil",
+      "ticker": "XOM",
       "sector": "Energie",
-      "title": "Are Global Oil Stocks Big Enough to Weather Another Six Months of US-Iran War? - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd2o2Yjd2SEdLbWpDUWwwOUduSjdlZF9PdVhrRkRTVDdKSkx3X1ZjMmlmaFl4YkhUWEFWbDA4ZVV4OFFKTWdLbFRCc1d5X2ZSWEF4N2lNcUNYX0VBNV9nc0I5bXBuMExWR25pV0J3b2RJcDJOeGVadmwwQ09PVDVLZzR4ZFh0UXkzU3NRVTl4VC1GMlZuNzI0WmJxQzl0WnRKNmJXMEQ5b0FkWUN4?oc=5",
-      "date": "Fri, 25 Dec 2026 13:20:59 GMT",
-      "summary": "Are Global Oil Stocks Big Enough to Weather Another Six Months of US-Iran War?    EnergyNow.com"
+      "title": "Rep. Kevin Hern Trims ExxonMobil Holdings Again, Selling Up To $50,000 - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ08yeFA5X2d2NUtoOS1tT3JFNnBPeXVTaUUtal9uRzVMVDJIdGpsR3dOWk8zOFQxSnJDTlU3aEJDNWZOeUtqSmlnR3B5eHRjTUszdFI5ZGtIdDRRZlRCd3JSOEk3UlNSSWVGX2d0TzlhTlNlOXhKeGx5NjF5dGNMQ3FuS0xwbmYtaG12RFcyQVhEVm5BSlhLSC1RU0RVMmU3b0JiNFIyYzM2bG9wVGxOMDNyWTA2eHh5UnhHWQ?oc=5",
+      "date": "Fri, 25 Dec 2026 16:45:13 GMT",
+      "summary": "Rep. Kevin Hern Trims ExxonMobil Holdings Again, Selling Up To $50,000    Benzinga"
+    },
+    {
+      "company": "IBM",
+      "ticker": "IBM",
+      "sector": "Technologie",
+      "title": "IBM (IBM) Beats Stock Market Upswing: What Investors Need to Know - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTDY3QVpxdE9VRGR1TDBuNS1SVFpkdkNYZmg4MmRJMG5PbTduOTFnNXRaLVdQc09GRjZKeDkwTlo4bF9jaURIeTdSNU4zZDNmdHlidWhzLXlvNkJhNXFCc3JERlVBZ3lIOV80R0FkYzJLTzRaYXhuRlFmOHRRQzl1d1FlS05namlfbGpPZS1RV1RpVm5mRExlVE9ucUEtejhrcTAybS1SRDJCN0NIRThoRDdRUFZxZm1QbW1ibUtRMm9XRDdPSTJjVklZWmo0bUxyLXk5cQ?oc=5",
+      "date": "Fri, 25 Dec 2026 16:30:25 GMT",
+      "summary": "IBM (IBM) Beats Stock Market Upswing: What Investors Need to Know    NewsBreak: Local News & Alerts"
     },
     {
       "company": "Palo Alto Networks",
@@ -345,49 +660,13 @@
       "summary": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?    Nasdaq"
     },
     {
-      "company": "CATL",
-      "ticker": "300750.SZ",
-      "sector": "Technologie",
-      "title": "Contemporary Amperex Technology (SZSE:300750) - Stock Analysis - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNakZlZWM0eFNVbXlncUFuWFlHUmI2eEtDdmstb0VuZ2dSNDk3Z1d3Njk2aTluYWhZR2Z0TE9sdFJpaGsyU0JlN2h0SGdRSVNDT214aThEdUktSTZRZWpVSHRpWlh4MExvSDdQUk95Tm5ZQXNNTUNxVWdpLVlxWUJabzBhV1ozandYakFwNXAwcGNaWnRYLXVXV0lvSEU?oc=5",
-      "date": "Fri, 25 Dec 2026 08:00:00 GMT",
-      "summary": "Contemporary Amperex Technology (SZSE:300750) - Stock Analysis    Simply Wall St"
-    },
-    {
-      "company": "CATL",
-      "ticker": "300750.SZ",
-      "sector": "Technologie",
-      "title": "Contemporary Amperex Technology Co., Limited (300750.SZ) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SX2NjSEVTVkM2dWJGTnY2cEZQRGdOZC1OVS1GRTVYWlRjVDE0X2Exa3RxSDl2ZkIySGZUa0dxZ19vN0hpVW0yOXo1V0JoR3R1TE82WlQ4N1Q?oc=5",
-      "date": "Fri, 25 Dec 2026 07:04:25 GMT",
-      "summary": "Contemporary Amperex Technology Co., Limited (300750.SZ) stock price, news, quote and history    Yahoo Finance Singapore"
-    },
-    {
-      "company": "Frontline",
-      "ticker": "FRO",
-      "sector": "Transport",
-      "title": "3 Key Insights Investors Should Know About BrightView Stock - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEtKNjJQOEV2OWk3UkliczNRU2FIeXotSkhjcWNRM0VzSHEyanhJTFpveHp1bDhsQy1kWUtkVmFzTWV2NkZpaUJZenhYbUk4blE5bmY5cjh6b1pLZlR0ZnVlLXhQUFRZZFhyWjM3N2NLb1NaaWllMEZPcW5PbEkxcFlpanJJTFhsck0zLTdQbmNTVlNUV3c?oc=5",
-      "date": "Fri, 25 Dec 2026 06:35:00 GMT",
-      "summary": "3 Key Insights Investors Should Know About BrightView Stock    Nasdaq"
-    },
-    {
       "company": "BHP Group",
       "ticker": "BHP",
       "sector": "Grondstoffen",
       "title": "BHP Group Limited (BHP) Stock Forecasts - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdkVRaFhFZ3ROUFdBNERFZXFla2dTaHg5SkRpSi0wcEwtTnVBNDh6SUwyUFQzWXZvV0tIRWJFbjhtRFRSRHMzRV8wa3RJRjRiVXRqb3p1VEhNckQ0elZhWVdwalFDc0pHRDFQZ0ZSM2pRRTVuNDVHWnRYQ0ROVXpTdU9RZF82bUEtWnpFcg?oc=5",
-      "date": "Fri, 25 Dec 2026 06:33:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnV3b2FEbU5qemZHczdKUEp5M0J0WGttdVR5Y2lyNkczNThtZHBWLVlGSlVOejEtTDJmTHg1UWFHZGt3RGNiUV9KWmxQYmtiaU1GV3luem84ZWk3Ujc4TGFuazhKN0ItSnFwX3owSTJDeWYwUFczRVBhcnlLbTg5M0ZZR2wtOWo4VlFEUHRB?oc=5",
+      "date": "Fri, 25 Dec 2026 06:36:48 GMT",
       "summary": "BHP Group Limited (BHP) Stock Forecasts    Yahoo Finance"
-    },
-    {
-      "company": "Shin-Etsu Chemical",
-      "ticker": "4063.T",
-      "sector": "Grondstoffen",
-      "title": "Disco Corporation (6146.T) stock price, news, quote and history - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02bmNEWlVyRFRrV2VuVzdQSDlyelJDYWJQRzBPY2FMQUFZRjBCa1lMYV9XYndzaWJaY3lqTXFxV1RWWWpScVVBX0ZJUXBiYm1pNHBEeA?oc=5",
-      "date": "Fri, 25 Dec 2026 06:30:00 GMT",
-      "summary": "Disco Corporation (6146.T) stock price, news, quote and history    Yahoo Finance UK"
     },
     {
       "company": "Shin-Etsu Chemical",
@@ -408,6 +687,15 @@
       "summary": "Key facts: MTU BlackRock stake dips; Neuberger trades; Allianz reports none, FIL moves share    TradingView"
     },
     {
+      "company": "UPS",
+      "ticker": "UPS",
+      "sector": "Transport",
+      "title": "United Parcel Service (UPS) is a Top-Ranked Value Stock: Should You Buy? - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUnFJMWF2bkJWdFFQalczeE5DS1JhUEVjSC10STlSZnhSNU1kU3hrcUtST1Y0d2pWRjFiQ3JNbHNldC0wUkVJcDdVa1VnWnF6Qk9lVnZOMTBoallxNW1ZVWZlUmRjTVVla2h3SVExTEZDQUdHSFY4R2pWT1JYczlUWE1HMVRxbm16ZWdZWlB6OW5SSHEtdTN0UTQ5SDhWMno2bGk3c3ZGZ1RHbjVRRXBVVl9PUWp5LUhlc2dWX0VaMTVWczR3Ujd4YTdjal9UdmJTSmFreWc4ZW4wcGxN?oc=5",
+      "date": "Fri, 25 Dec 2026 04:03:26 GMT",
+      "summary": "United Parcel Service (UPS) is a Top-Ranked Value Stock: Should You Buy?    NewsBreak: Local News & Alerts"
+    },
+    {
       "company": "CrowdStrike",
       "ticker": "CRWD",
       "sector": "Cybersecurity",
@@ -415,6 +703,33 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNODlEQUNBOHhaaEhfcE04NXFtaG14OG8xbVp6d0JaSTBVZmtNelVaZFY3Qkw2ZzMzdGhMelA2em5EWWQ3ZzVOWk9DWlIzUlB0UFZzamZXN3dIdDlFa05UNFJidmZsMl84SU5kdmdhY09DXzBRY2pzLTVTa2JpeXk1cWtObkNKNTRSVjN4S3VISmJ6STU3cEJWU2hNSks1RTM1T0xV?oc=5",
       "date": "Fri, 25 Dec 2026 03:56:15 GMT",
       "summary": "CrowdStrike Stock (CRWD): What the 24 December Earnings Note Verifies    OrcaRouter"
+    },
+    {
+      "company": "UnitedHealth Group",
+      "ticker": "UNH",
+      "sector": "Verzekeringen & zorg",
+      "title": "UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeklEd1NnQUxXQmJIdU5LV09PT21EVDlxbnRzTXRyQzdiclF2ZVlSR3FRckNIRG1vMzdoMjRvMHpqVWt2S1daQl9sTEZpcnVzNHhpbFpZd2NZVE5DTzZIU0VnZVlETVpEOVhreUZJTlc3TEFOb1JKQV9QVEJ2RXNOVi1DUEdfeUpwUTBZd28tQmNicDhHY01jejkzX3d1MVlCeHVYUkpPQ1pqdWZYMnlsY2JPdnNqN0pHQm02cHVVWEFubmZoMTBRVE9QRnM0MTl0MUN6SjJBb0VnbTlqY3RtRg?oc=5",
+      "date": "Fri, 25 Dec 2026 03:44:53 GMT",
+      "summary": "UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know    NewsBreak: Local News & Alerts"
+    },
+    {
+      "company": "CrowdStrike",
+      "ticker": "CRWD",
+      "sector": "Cybersecurity",
+      "title": "Is Earnings Beat Altering The Investment Case For CrowdStrike Stock (CRWD)? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbElBT1FxaFJhRTRUZDdudGQ0MXlkMGpwckkxS2FCMGYyQXlXVnFzUzBCeUphazhQWmdIT1Z6Y1VGMnZiZXduX0J3UGRNWTg4YkNHWjY2el9HdXJReTBMNEM3Uy1Cb2NEVHZ3VkFJU3FJMkpOeGxZMkxKOHBMQjNVNUpiN25ISGVmbXJYTVhPbWdUVWl0Y20ybUlPbnBNRWVwdmY0TjdB?oc=5",
+      "date": "Fri, 25 Dec 2026 03:10:00 GMT",
+      "summary": "Is Earnings Beat Altering The Investment Case For CrowdStrike Stock (CRWD)?    Yahoo Finance"
+    },
+    {
+      "company": "Xylem",
+      "ticker": "XYL",
+      "sector": "Water",
+      "title": "XYL Breaks Below $95.79 Support - Stock Traders Daily",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUR5OFRCeWdCMVNvNnFTbERSV2ZZLUJLVjFxMXFyN1o3VkhHdWFUX1VxMVIydWxYMmUyM3Nhbm5QN2lzTENSUUUwSjE4TC1vVDY2NF9HRDhwNk50SmdTazJIQ21kTUpNeFR4b2NMUFdVY0JYNzVGc2laU05ydkF3NmZBdFlyN3k0ajRVOHBTUHBGY25CSEJIdUx4VmhxT0p2WDlFYi1rWV9TVmlLdXpKZllBc2lXc2FUU0hxd3FVVi15MUo3VXc?oc=5",
+      "date": "Fri, 25 Dec 2026 01:58:03 GMT",
+      "summary": "XYL Breaks Below $95.79 Support    Stock Traders Daily"
     },
     {
       "company": "Equinix",
@@ -426,13 +741,22 @@
       "summary": "Equinix (EQIX) Jumps 1.0%, GF Score 88/100    GuruFocus"
     },
     {
-      "company": "BHP Group",
-      "ticker": "BHP",
-      "sector": "Grondstoffen",
-      "title": "BHP Group (BHP) Falls 0.1%, GF Value Says Overvalued - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUVPTXdtUEltQXVzUlFZMjBWbURLVzB0M1c1ZlNjUEUtYmUtVUFWYmVwYVBOUUNtTmVRTWk0M0UyX2lCSEZtWWIxUnlVNmtOX1NVMFZkRldhSmtVVjBGZmJyNWZpOEUwNXU3YVFNT01ESXlnZHZHV3ZRSGtTd01DNk5raUYtLTRadFU0cDJ6NA?oc=5",
-      "date": "Thu, 24 Dec 2026 23:56:33 GMT",
-      "summary": "BHP Group (BHP) Falls 0.1%, GF Value Says Overvalued    GuruFocus"
+      "company": "DuPont",
+      "ticker": "DD",
+      "sector": "Water",
+      "title": "SSR Mining Strengthens US Portfolio With Roxmore Acquisition - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdmtGclBudXlFYXNVMEgwOGM2by0xZzNva3hpOVBnWHNvNnRBTk9OQ2ZacWZZOHVWSFV5NlFhQXZpVUM3dW5WNGNhbmx1aWc5MU50N1pJM0toSUxCOE0zMFJMdGU2VHdEZm9uNm9GOUNxZWVRMmxBVkF6cTc5d25XTGhUX2RBRXEzOHhaNEVGMjlJbVlUMHpwdnU4SXk1aGJUazNSSEs4NVl0RmdiNE9MMWZyWUhYNjV2Ti1PU1JKSktYWmtqUWFJb2FyZUdqLURxelE?oc=5",
+      "date": "Fri, 25 Dec 2026 00:41:17 GMT",
+      "summary": "SSR Mining Strengthens US Portfolio With Roxmore Acquisition    NewsBreak: Local News & Alerts"
+    },
+    {
+      "company": "Maersk",
+      "ticker": "MAERSK-B.CO",
+      "sector": "Transport",
+      "title": "A.p. Moller - Maersk A/s Stock Price Forecast. Should You Buy AMKBY? - StockInvest.us",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sck1nSmNRVGpyd1pfY2tPem5fQ0h6WUl4MmdHcXd2Z1I1S0Y2LXhpbGdBNkFhaWp4UUlrSHY3aE5NZy14eTlEdFNn?oc=5",
+      "date": "Thu, 24 Dec 2026 23:20:59 GMT",
+      "summary": "A.p. Moller - Maersk A/s Stock Price Forecast. Should You Buy AMKBY?    StockInvest.us"
     },
     {
       "company": "Palo Alto Networks",
@@ -453,15 +777,6 @@
       "summary": "Dupont De Nemours Stock Price Forecast. Should You Buy DD?    StockInvest.us"
     },
     {
-      "company": "UPS",
-      "ticker": "UPS",
-      "sector": "Transport",
-      "title": "United Parcel Service Stock Price Forecast. Should You Buy UPS? - StockInvest.us",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wTVZycnFibVRvdkcyYkZIZy1waHpQNmVZMlluSDF6U01UUktvanVnbll5d09IQUxmNFE3Tk4ybUowZ0NlczBn?oc=5",
-      "date": "Thu, 24 Dec 2026 22:43:22 GMT",
-      "summary": "United Parcel Service Stock Price Forecast. Should You Buy UPS?    StockInvest.us"
-    },
-    {
       "company": "Vertiv",
       "ticker": "VRT",
       "sector": "Technologie",
@@ -469,15 +784,6 @@
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43azNhdk9hYzNkQ3RfcXJzLUMzYnhaWnlCZjFSMWZ1bTBJWGRDOEZRUkZzS0t5bVJCaFAzc2Z2LWxJUzdYcVYw?oc=5",
       "date": "Thu, 24 Dec 2026 22:42:30 GMT",
       "summary": "Vertiv Holdings Stock Price Forecast. Should You Buy VRT?    StockInvest.us"
-    },
-    {
-      "company": "IBM",
-      "ticker": "IBM",
-      "sector": "Technologie",
-      "title": "International Business Machines Stock Price Forecast. Should You Buy IBM? - StockInvest.us",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsTFM1Y2U4bDRJdlQ5MlJDbk1WNE84SzBIYmVrNldfdTZrX0VvUm81anBxbzVwRkdNcERjQUgyMExXN3llVUJR?oc=5",
-      "date": "Thu, 24 Dec 2026 22:42:27 GMT",
-      "summary": "International Business Machines Stock Price Forecast. Should You Buy IBM?    StockInvest.us"
     },
     {
       "company": "Uber",
@@ -498,24 +804,6 @@
       "summary": "Unitedhealth Group Stock Price Forecast. Should You Buy UNH?    StockInvest.us"
     },
     {
-      "company": "Eli Lilly",
-      "ticker": "LLY",
-      "sector": "Verzekeringen & zorg",
-      "title": "Eli Lilly Stock Price Forecast. Should You Buy LLY? - StockInvest.us",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sUXE4REVFX2FsZmJzVVllbHlUZnJ0NEprZjRzWExrTWp6aHE4VTZCY00tRGNIc2ZEYUFGNlZDUnJ1X085MU9r?oc=5",
-      "date": "Thu, 24 Dec 2026 22:42:08 GMT",
-      "summary": "Eli Lilly Stock Price Forecast. Should You Buy LLY?    StockInvest.us"
-    },
-    {
-      "company": "CrowdStrike",
-      "ticker": "CRWD",
-      "sector": "Cybersecurity",
-      "title": "Crowdstrike Stock Price Forecast. Should You Buy CRWD? - StockInvest.us",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ralRqSEZrYmpLZlVidmUwbkNBVUE0WWxyZFZVbXBYcjRMdHBzYkRlYnZzYVJnQmJRaGR1T3VlTFpYM2lHcHBtRg?oc=5",
-      "date": "Thu, 24 Dec 2026 22:18:15 GMT",
-      "summary": "Crowdstrike Stock Price Forecast. Should You Buy CRWD?    StockInvest.us"
-    },
-    {
       "company": "Equinix",
       "ticker": "EQIX",
       "sector": "Technologie",
@@ -532,33 +820,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rQm9UY2lsTzFURlQ0MjltUU5IcmRWdXdQbkc1MXJmM0pISXJkOEJPTzFIdTVXNVBONWg4SmRuY21MV3gzTGhIdzdPdl9iMWV5MGxtVHpKRGxZXzVlUGhoSm1uZy1faTBMNTN1MEJXZlQ1ZXkxNnRMblBrYU5saEU?oc=5",
       "date": "Thu, 24 Dec 2026 22:15:00 GMT",
       "summary": "Equinix (EQIX) Laps the Stock Market: Here's Why    Nasdaq"
-    },
-    {
-      "company": "Eli Lilly",
-      "ticker": "LLY",
-      "sector": "Verzekeringen & zorg",
-      "title": "Eli Lilly & Co. (LLY) Stock Price and Data - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBseldxR3dPM2NhVGR4WXg4SF9uTlVlTUhiTkREcWFjNlY1VXVDa0V4Z3JUTzhBWmN1LXBmTTh5LXhrZmhCSS1pNW0wcGQ5SGRHb0gwTnJCRlA1YUlGV1pUTjNraHdQaG8?oc=5",
-      "date": "Thu, 24 Dec 2026 22:14:33 GMT",
-      "summary": "Eli Lilly & Co. (LLY) Stock Price and Data    Business Insider"
-    },
-    {
-      "company": "ExxonMobil",
-      "ticker": "XOM",
-      "sector": "Energie",
-      "title": "ExxonMobil Holdings Corporation (XOM) Stock Price and Data - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5bXY4cDM4OFEtc3R5WHhBMWU0aktBWno1Y2dmb0xCTmVmcXp5T1hDcktMSWVWMndXcWdxeDRiN1NRMmFxeWo1Q3RreWMwOVNMSkNUVmg0MFBzeUJ4NkpFck9mWkZrQmM?oc=5",
-      "date": "Thu, 24 Dec 2026 22:14:05 GMT",
-      "summary": "ExxonMobil Holdings Corporation (XOM) Stock Price and Data    Business Insider"
-    },
-    {
-      "company": "Uber",
-      "ticker": "UBER",
-      "sector": "Transport",
-      "title": "Uber Technologies, Inc. (UBER) Stock Price and Data - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vNUFlWV9Mekh3eGxoVlZlWVY1X0RUYWU2TGNlT1NObmxvMkRtcFE3TU5GSGZZWXlFN05nei1GWU04UkpaektqZmVqOHlsWU9LOW83RjJwaTFUR3hLT0JvWFlhYW0xdTlX?oc=5",
-      "date": "Thu, 24 Dec 2026 22:14:05 GMT",
-      "summary": "Uber Technologies, Inc. (UBER) Stock Price and Data    Business Insider"
     },
     {
       "company": "BHP Group",
@@ -588,13 +849,13 @@
       "summary": "CrowdStrike Holdings Inc (CRWD) Stock Price, Quote, News & History    Benzinga"
     },
     {
-      "company": "IBM",
-      "ticker": "IBM",
-      "sector": "Technologie",
-      "title": "IBM (IBM) Beats Stock Market Upswing: What Investors Need to Know - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXpSc29CcDVYTVh0blRzTHdiQUo0SGt1aVJsUGk3M25KVnB0YjFOa1p6Vm8xa2RBRlUxQjRGcTdvU0pDODVvUnl4aHJPYTcxc1ZnZy0zV2d0Y3h3bjNvNHUtWExyTmhkZm5WcVZXZ2dGZ0xtLXdTdUlIWlpUWmIzbk1ucW1GRjhNdHRxTnN2dkRfVENWZ3c?oc=5",
-      "date": "Thu, 24 Dec 2026 21:45:05 GMT",
-      "summary": "IBM (IBM) Beats Stock Market Upswing: What Investors Need to Know    Yahoo Finance"
+      "company": "Eli Lilly",
+      "ticker": "LLY",
+      "sector": "Verzekeringen & zorg",
+      "title": "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTlycWdDUURYbHVqczhqSUo2eE96Z0Vuc3B1c1JXaVJVVnlXd3REenBXT3JkTFEwR2FlZVlrbkszd0R3SXZLV29PY2xoQ0FfRnQ1bmtBRkE1WmF6ZGF5R3k5bkQ5SWlFRkFfMWRtaEZ0QzJHT3JfTnIzR29Za3dncWkxLUFqYVdKN1FYSzN6QXNkWUc2Y2UzbV9Xaw?oc=5",
+      "date": "Thu, 24 Dec 2026 21:45:06 GMT",
+      "summary": "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing    Yahoo Finance"
     },
     {
       "company": "Equinix",
@@ -642,15 +903,6 @@
       "summary": "PetroChina Company Limited (PCCYF) Stock Price, News, Quote & History    Yahoo! Finance Canada"
     },
     {
-      "company": "Allianz",
-      "ticker": "ALV.DE",
-      "sector": "Verzekeringen & zorg",
-      "title": "Allianz SE (ALIZY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VZTNodDJXQ1RHdlJOXzRMbjhjcm1rbXdWcFNPVm1KNW1aeUo0WFVaRnJxSm1PMXY5OUZ0WEs4TThxd3dyOFAtN0kxR2JZb2lVQm5B?oc=5",
-      "date": "Thu, 24 Dec 2026 21:00:00 GMT",
-      "summary": "Allianz SE (ALIZY) Stock Price, News, Quote & History    Yahoo! Finance Canada"
-    },
-    {
       "company": "ABB",
       "ticker": "ABBN.SW",
       "sector": "Technologie",
@@ -660,6 +912,15 @@
       "summary": "ABB Ltd (ABBNY) Stock Price, News, Quote & History    Yahoo! Finance Canada"
     },
     {
+      "company": "CATL",
+      "ticker": "300750.SZ",
+      "sector": "Technologie",
+      "title": "Contemporary Amperex Technology Co., Limited (CYATY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kSW9ua0s1WEQwSERSQTFrUUhoTnpFaENwdlBEdHFXd0phYWRTS3R1THVhVmxpLW1Ea05TZGoxTG0tM3lCeUZEV2oxQTRncGdKSWxv?oc=5",
+      "date": "Thu, 24 Dec 2026 21:00:00 GMT",
+      "summary": "Contemporary Amperex Technology Co., Limited (CYATY) Stock Price, News, Quote & History    Yahoo! Finance Canada"
+    },
+    {
       "company": "Zijin Mining",
       "ticker": "2899.HK",
       "sector": "Grondstoffen",
@@ -667,6 +928,24 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLTllKMllLSVJxQld5X2dXSUVFNHYxM1gxVmhoaVpLVVpoZjJxN050aHRReWxPanpEYWdGQTQ4QzlfVl9jTHBxbnFnQkJzLVhSTkhv?oc=5",
       "date": "Thu, 24 Dec 2026 21:00:00 GMT",
       "summary": "Zijin Mining Group Company Limited (ZIJMF) Stock Price, News, Quote & History    Yahoo! Finance Canada"
+    },
+    {
+      "company": "Shin-Etsu Chemical",
+      "ticker": "4063.T",
+      "sector": "Grondstoffen",
+      "title": "Disco Corporation (DSCSY) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DT2lDLUdUQ2lZamR6ZWdQdkxlTURUbHlzbmQwWHkyUEZtWGY4WlZvTlp3ZGtPLW1jWDlUcWVKQmprcnRVdGRteFJEcmFwaTI1LVNZ?oc=5",
+      "date": "Thu, 24 Dec 2026 21:00:00 GMT",
+      "summary": "Disco Corporation (DSCSY) stock price, news, quote and history    Yahoo Finance Australia"
+    },
+    {
+      "company": "Xylem",
+      "ticker": "XYL",
+      "sector": "Water",
+      "title": "XYL Technical Analysis | Trend, Signals & Chart Patterns - ChartMill",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YSXBPOThFdDZuLWN4ZW5LZFlaejE2MmFLQXRfNk9SUWt3X1VjRnZWZExSdWVISDFDcUlGb2ZCVnZ6SkdtdllnN2gxLXI2VkZ6TlcyZThSeG5lNjh5b1ZkNG1VbWJqYlNmNjhZRw?oc=5",
+      "date": "Thu, 24 Dec 2026 21:00:00 GMT",
+      "summary": "XYL Technical Analysis | Trend, Signals & Chart Patterns    ChartMill"
     },
     {
       "company": "Maersk",
@@ -741,6 +1020,15 @@
       "summary": "UNH Stock Price, Guru Trades & News | UnitedHealth Group Inc    GuruFocus"
     },
     {
+      "company": "Palo Alto Networks",
+      "ticker": "PANW",
+      "sector": "Cybersecurity",
+      "title": "PANW Stock Price, Guru Trades & News | Palo Alto Networks Inc - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TUktyZEpGRlB2UlUwZEpKa2haODROc0h5OGxwMjRQRWxoSEVzQ3lyZjlYZU02cjJ3Nm1id1JBUWFnczVaR3JQcFZtRzd0U1dXeGd1WUxNOA?oc=5",
+      "date": "Thu, 24 Dec 2026 18:20:48 GMT",
+      "summary": "PANW Stock Price, Guru Trades & News | Palo Alto Networks Inc    GuruFocus"
+    },
+    {
       "company": "IBM",
       "ticker": "IBM",
       "sector": "Technologie",
@@ -750,13 +1038,13 @@
       "summary": "IBM Stock Price, Guru Trades & News | International Business Machines Corp    GuruFocus"
     },
     {
-      "company": "ExxonMobil",
-      "ticker": "XOM",
-      "sector": "Energie",
-      "title": "ExxonMobil Holdings Corporation (XOM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4ZnRxVkdidkN5Z1huOFMzaWQ1a3BTLW5tTi1pUDlzVENHeVVSd2gxMm5MNmFiX1lrZlBtb0NBX2dhMEgyWjZhY2I5NXo4OGZN?oc=5",
-      "date": "Thu, 24 Dec 2026 18:02:40 GMT",
-      "summary": "ExxonMobil Holdings Corporation (XOM) Stock Price, News, Quote & History    Yahoo! Finance Canada"
+      "company": "DuPont",
+      "ticker": "DD",
+      "sector": "Water",
+      "title": "PC Connection, Inc. (CNXN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SQTltTWFkTldxNVJqSFRzak5nQVdpVWVZRXFKRElYVU4wYVI4d1lidG1DWC1xR0YtRGVQVk9WUGFqU2UzR1BzYWhYWUNXbVVidEE?oc=5",
+      "date": "Thu, 24 Dec 2026 18:00:01 GMT",
+      "summary": "PC Connection, Inc. (CNXN) Stock Price, News, Quote & History    Yahoo! Finance Canada"
     },
     {
       "company": "IonQ",
@@ -766,6 +1054,15 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QcHNhcVBneWl5aGt6MFNxQTNQNDBOMnJ1Wm5naHdNaWFack11OGc2c1V3Sm4xMHZqWm1KTE51QkFDNzI5RTFuNDNrWDVpQQ?oc=5",
       "date": "Thu, 24 Dec 2026 18:00:00 GMT",
       "summary": "IonQ (IONQ) Stock Price Today: Pre-Market, Overnight & 24/7    CoinGlass"
+    },
+    {
+      "company": "Maersk",
+      "ticker": "MAERSK-B.CO",
+      "sector": "Transport",
+      "title": "A.P. Moeller-Maersk A/S ADR Research & Ratings | AMKBY - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHejcxV2NteS1QVHF2bHFYaEgxVjFWQ0dpN0gyMkRpdHg1QThKck1PNTRVQTBzRE1xRFpIb2tnamVZby1idmNmTmdRQXB0NDRHQjMzdmtZbmY5aDJOZHM1MVRTNVNVZjJTcjB2UFJpWXZDV28?oc=5",
+      "date": "Thu, 24 Dec 2026 17:59:00 GMT",
+      "summary": "A.P. Moeller-Maersk A/S ADR Research & Ratings | AMKBY    Barron's"
     },
     {
       "company": "ABB",
@@ -780,19 +1077,19 @@
       "company": "Equinix",
       "ticker": "EQIX",
       "sector": "Technologie",
-      "title": "symbol__ Stock Quote Price and Forecast - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnX3VJajN1Q3cwa3hmVzAtVFMwLUxIN3B4YnFPc1dfU0RMWno4VXM4ei1tRUotUWVySm1aX2NEanJTaEI4cW9XeEdFVmZOZUd2?oc=5",
-      "date": "Thu, 24 Dec 2026 17:07:31 GMT",
-      "summary": "symbol__ Stock Quote Price and Forecast    CNN"
+      "title": "Should AI Ready Expansion Require Action From Equinix (EQIX) Investors? - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMF8xOXVpRmotYUZQM2NIMEEzMjNUSVRQa0h4ajJaU04ySTdwVHlWU0w1NzJGZVk4cWRsZWxXWGE1b3ZMdFBtOFJUM2c1Qm1aMzREellBOTRJcUVHOHRBbUxUanZHSW13YzVTVFp1ZGhOVDE5S1Z4YUpXdW1taHJKejVyWWowWTJlZVUzUnhJVmM5WlJ1dnBiVTh0ZFgyLXQxVEJWWEdxcDBIWlpTeHhRbmRfbmdYX3BZWkdncmZwSEF4MDFDSFBKONIBzgFBVV95cUxQUWl1V0ZINGxVMlZ6RllBVmoxTVl2ZjdEMFRibnJyWnNVSEdQVG1FeUxfbXJ3aTY4NHNkQU1DNVJmYmZaQjhNbTZTS3VvYnJ0b2FHN2NNbWR0aU9HVzhWZmpwTTU4RWgyOWgySjFNSjBEd0JYRWpaWm1obXE5b21MOE5XSC1KTTBrM2tXNkZJWnBkUWxFaUQ1NnJENHVhZzBPd0xUczVkMGxwYTZ0RFd2U0UtRUhHSGw5TDdKUF9kSGRBb3Z1c1RGUlpsTmRiQQ?oc=5",
+      "date": "Thu, 24 Dec 2026 17:11:44 GMT",
+      "summary": "Should AI Ready Expansion Require Action From Equinix (EQIX) Investors?    Simply Wall St"
     },
     {
-      "company": "IonQ",
-      "ticker": "IONQ",
-      "sector": "Technologie",
-      "title": "Don't Buy IonQ Stock Just Because It Looks Cheap - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdHlPMjctQ0ZGTVJoOXZvWVl1d1NfTWVTcjhoRUVGaWl2anVPR1NHZHNDQ056M0NYRE1OQTVNYUlCejFTcXJmaDZfY2hKM29lTVNvX0FoMnhaZG9qZVAzSUJ5anF0Qzl2WmcteW5zdURMQTNpeEVZcWhaUHlKTmcxQVY5cHMzdG9GNWRGWnNHS1RST1E?oc=5",
-      "date": "Thu, 24 Dec 2026 16:40:05 GMT",
-      "summary": "Don't Buy IonQ Stock Just Because It Looks Cheap    Yahoo Finance"
+      "company": "BHP Group",
+      "ticker": "BHP",
+      "sector": "Grondstoffen",
+      "title": "BHP 270115 65.00P (BHP270115P65000) Stock Options Chain | Quotes & News - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qZFNPdy1rdmQ1Q3lXYlNyaU0yemNGZ1ZUVUctTXpyODgxS0lJOGU5WFV1UjZLVlFMMldJUHpMc0JZOHlienMzS3lzLWhBS09KTVpteHEzWF9tSThNREE?oc=5",
+      "date": "Thu, 24 Dec 2026 16:47:00 GMT",
+      "summary": "BHP 270115 65.00P (BHP270115P65000) Stock Options Chain | Quotes & News    Moomoo"
     },
     {
       "company": "Shin-Etsu Chemical",
@@ -831,15 +1128,6 @@
       "summary": "Palo Alto Networks Stock Faces New Risks After Cybersecurity Buying Spree    Barron's"
     },
     {
-      "company": "UnitedHealth Group",
-      "ticker": "UNH",
-      "sector": "Verzekeringen & zorg",
-      "title": "UnitedHealth Group stock weekly forecast: Support at $341 comes into focus with neutral oscillators - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXBTdS1zYjRQU0F5R2Q5azUyRU13NU1EZENuQXRyeDAxMEFWdl9HMzYxY1Zra3lyWF9TVmVSTUFyWTlsV0V4aXY5WFhPenE0TE5veHB6UTk5TXIxNlhyelh0OWJOTEI4Zlk5RmkwSkVyQjZ4anlhTUFQTjd0Zzdib0p6Q1BfWUJ0TU0xRkFfUENPc3loQXVn?oc=5",
-      "date": "Thu, 24 Dec 2026 15:02:54 GMT",
-      "summary": "UnitedHealth Group stock weekly forecast: Support at $341 comes into focus with neutral oscillators    Traders Union"
-    },
-    {
       "company": "DuPont",
       "ticker": "DD",
       "sector": "Water",
@@ -847,15 +1135,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnVYakIySzRGa08wMjFrbnNQZTZMeGd4ZElvalhnSE5qTmt5VXcwbm5hZFc1QWl5MlBMTktCLUM1Y0tRMUhBMERBRE13MzZibF9VTjNyVGcxallYQzNORzBVdnpHQ1VUdnhUWkVOSzRoWm5CUTZMV1lhVDNQa2lyU3NaSjgyTUdqRjA5UzFmWXkzUzJuWHVERllkV05MNjZvNkRsRUt1TFRuWktPOTZiRTVyUW1RSnc?oc=5",
       "date": "Thu, 24 Dec 2026 14:48:00 GMT",
       "summary": "SSR Mining Strengthens US Portfolio With Roxmore Acquisition    TradingView"
-    },
-    {
-      "company": "BHP Group",
-      "ticker": "BHP",
-      "sector": "Grondstoffen",
-      "title": "BHP 270115 40.00C (BHP270115C40000) Stock Options Chain | Quotes & News - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kNEpsQ2piSlBRNVRyM2xyWWxpWF9tVXgzN2MwNVJCVC1wZ3RNTWx4akktTzc5QzEyengzWGREaEg3dTVkVXliM0xUMFZ6ZlBLekcyb3ZMOFYxY21veVE?oc=5",
-      "date": "Thu, 24 Dec 2026 14:30:00 GMT",
-      "summary": "BHP 270115 40.00C (BHP270115C40000) Stock Options Chain | Quotes & News    Moomoo"
     },
     {
       "company": "Vertiv",
@@ -879,10 +1158,19 @@
       "company": "ExxonMobil",
       "ticker": "XOM",
       "sector": "Energie",
-      "title": "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOG8xQWxXTU8tNjFueVJ0UFo0WVFhR3pfNGQ1a1pLV2V2VGpaaHdZanpJNXhZb3R0elJpTlhzblpXMEgwOU1WM0RhM0IxUWNOYWt0XzNYYzc5b0xaYlRYYU4xNjFLMmQzVGVxMzgzcFZjYXNBcFFPOUhzLThabnM0Tjh6V2tzM3hPR3NzRm11azhOb19HT1M0OXhDb1J2TFg2SVVSaGI0S01FeFI0S2VSMVIyWGdaQzNh?oc=5",
+      "title": "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTlp0NE5Dcnl2UTdqNUU0TV8xN29yNDZiQmxSSm1wSHJ5LUFrTzZyNmR1ejBxeTkzS1YwS2JCbjN4QjBXWEprZHEycVNPZkljcGFULS16UXlBWk9DVzZtY3liMGtMQ0VZbG1UYnFqOEdQdjJvU0IxdnV4ODAyZ1dmdXlZSkxXcUg4MDkzal9EdmNfTDg?oc=5",
       "date": "Thu, 24 Dec 2026 14:14:00 GMT",
-      "summary": "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market    TradingView"
+      "summary": "Why ExxonMobil's Low Debt Matters in a Volatile Energy Market    Yahoo Finance"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "ticker": "PANW",
+      "sector": "Cybersecurity",
+      "title": "Palo Alto Networks to benefit from strong cybersecurity spending in 2027: Yorkville Ives (PANW) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ3plaENGN3QwRVNoRHg5S04wSHFURDAwRjEzMkllVnNxNE5xalZ1R0FJR2x6eGYxYUdRc0ZCZlF4YWN0c3F4cDMyenNOV3J4d2NhczhvVXMxSVN2Q20wX19CSVkyT2ZXaW16cmZ6Y0JFck9QUFd3eUVrQjJrWkQ2LUlVYnhCWUV5VjRSamQ1Z3hCbGczVllwWXBFT0RtckxJYVZWcmJXT0JSaWppU2prVW51NXBiS2tnVHQ4dXd6bDAxNFk?oc=5",
+      "date": "Thu, 24 Dec 2026 13:31:36 GMT",
+      "summary": "Palo Alto Networks to benefit from strong cybersecurity spending in 2027: Yorkville Ives (PANW)    Seeking Alpha"
     },
     {
       "company": "Saudi Aramco",
@@ -939,6 +1227,15 @@
       "summary": "Is Vertiv Stock Fairly Priced Against Its Peers?    Yahoo Finance"
     },
     {
+      "company": "Frontline",
+      "ticker": "FRO",
+      "sector": "Transport",
+      "title": "Holidays present complex patient needs for health care workers - San Francisco Examiner",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSkZza2pPQnJuUE96aVBlYUhESUZfTy1YMlJ6UE16RHRaaGFwaElaczV5My1QenBsaEFPUjJwSVVTd0c3Ml9Eam4tZVdZVDRKRFN2TWVsMGJhN04xV0JWOTUtUXFQWjkta3p3VFIxNnltaXBJbkMzdkpYWHNTWTFTeUJkTTRkX21fNlpLOUhiZ3pKdzVJZ2Z3Y2U5cjFJMDFFcUk5ejdicVh4Q2FiclU1Z2xRMUw1Qmd5czZadWRIaWE2dWFpbFVfSkpxaUdaMUhJWnRXQVZ1T1JyWnNRSVRqd3NvaHdBOGFhX3c?oc=5",
+      "date": "Thu, 24 Dec 2026 12:00:00 GMT",
+      "summary": "Holidays present complex patient needs for health care workers    San Francisco Examiner"
+    },
+    {
       "company": "CATL",
       "ticker": "300750.SZ",
       "sector": "Technologie",
@@ -946,6 +1243,24 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc25mNG0yM0dVaXViY1dtN1Q5c2FRUld1TzJ2a1RqMVNBOXo5M01VbVdWUU9BTThreWVuN2tld3A1RmZGanBXaGpJTlZMV2tXS1BVYnZkUGtzRllkeU1pN0xzbEo2R1NvQ2RlT0tfQnZPZkhGRnpDZnBpZ0FFNGdBdldzcVlod0V2S053UGRNNUQ3MThHdmpGc0tYaHN0cWd4bGtSaw?oc=5",
       "date": "Thu, 24 Dec 2026 11:16:47 GMT",
       "summary": "Nio Signs CATL Deal for Large Cylindrical Cells Ahead of 2028 Switch    Electric Vehicles"
+    },
+    {
+      "company": "Frontline",
+      "ticker": "FRO",
+      "sector": "Transport",
+      "title": "Why retailers need to rethink frontline training and communications - Retail Customer Experience",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRldvYWE4MEotX1hlVXhucDhTeUl2ME5mT21GOWRFX2p5OHBDYnlmZks0dXRIanZvTDg4Y09jYWE2NXdFVUpuSkx0RG1YZ2hPVms1eG5EZTlIajlmVFZvTDFRR1VYc0M1R1Jzd2M5ZU9wZzVPd3kxLUdKU1Z3WGZoWUdaZHBkV3NMWWcybmF2VGprRTlhVEUyazZQRjVGZkdJS085ZFI5eXZpZXRYbmZ2TUN3WFZvdw?oc=5",
+      "date": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "summary": "Why retailers need to rethink frontline training and communications    Retail Customer Experience"
+    },
+    {
+      "company": "ABB",
+      "ticker": "ABBN.SW",
+      "sector": "Technologie",
+      "title": "ABB Repurchases 489,000 Shares From December 17 to December 23, 2026 - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2d1VjkxSmt4MUZCam5HbTZiOWpOQjZYU1NUWlpONV82MlJ6ZnhFcXYwUnpBeFNwQ0ZieVAxdXRqU1VVYnJtNUVyRWtvbUtSUmU0UHdKdFhkZnRhZl9uQTBILU13V2JoUF9lSGRJY0MxR2JVSm5XQkM3OVp4YVAtSTdIcjBXdlRKVkFVbVc2dHNlOE5CdW1kbWZYY1I5M0hhUHkwMGh6VXlSQ2JpQmVEYm84QWNlYnNLalE?oc=5",
+      "date": "Thu, 24 Dec 2026 10:34:48 GMT",
+      "summary": "ABB Repurchases 489,000 Shares From December 17 to December 23, 2026    TipRanks"
     },
     {
       "company": "ABB",
@@ -1002,6 +1317,15 @@
       "summary": "Xiaomi invests nearly US$100 million in CALB as China battery rivalry heats up    South China Morning Post"
     },
     {
+      "company": "CrowdStrike",
+      "ticker": "CRWD",
+      "sector": "Cybersecurity",
+      "title": "CRWD Price History for Crowdstrike Holdings Stock - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVc1FLdEhScG51QUlxSmhXODhyTUUxS3RJX0VYTzZzSXBpSXgyVHZrcUszV3phQVN1WWRaZDJaOXc5eUJDb1d6d2xzeFJFVDI0c0lldjdKaFhwQnp6MzNrdXl6WG56ZnpzYl9BZ0NPanptcjFGbHFn?oc=5",
+      "date": "Thu, 24 Dec 2026 08:00:00 GMT",
+      "summary": "CRWD Price History for Crowdstrike Holdings Stock    Barchart.com"
+    },
+    {
       "company": "Xylem",
       "ticker": "XYL",
       "sector": "Water",
@@ -1009,15 +1333,6 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53WXhXNERVS0JuczBKOWNLNWpLZkt0YTgzTmw2Y0RUT0tfZVd6SnE5MzBLc3lCcUNmTFV3NWZQNkYxdzR4eXVOZ1J0aFZrREV3UzV5a2dXek02OXFUSjdJQ3I1R0hkTHdTNGJJMDREU1hmQjRxYUtoY1diNEY?oc=5",
       "date": "Thu, 24 Dec 2026 08:00:00 GMT",
       "summary": "Top Xylem (XYL) Competitors 2026    MarketBeat"
-    },
-    {
-      "company": "Uber",
-      "ticker": "UBER",
-      "sector": "Transport",
-      "title": "Uber Technologies, Inc.: Target Price Consensus and Analysts Recommendations | UBER | US90353T1007 - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTzI1UGdueWpjdEQ2ZDZkb0pHSjZBWV95RnRPWGFJQ2NsYUplUFRla2xuMm5hRWMtbThsWFR4bHZEQmU5aDZjOE5qMTljVjZEWjIzejVuQVdzRjFJQ3F1NEdtdXFGOVpDMXhtQnhtcFRiZnE4eWxFaUl2cFVuWW1hX3poRC1HUk5XMm10bw?oc=5",
-      "date": "Thu, 24 Dec 2026 08:00:00 GMT",
-      "summary": "Uber Technologies, Inc.: Target Price Consensus and Analysts Recommendations | UBER | US90353T1007    marketscreener.com"
     },
     {
       "company": "Frontline",
@@ -1038,58 +1353,13 @@
       "summary": "Bhp Group Stock Price Forecast. Should You Buy BHP.AX?    StockInvest.us"
     },
     {
-      "company": "Maersk",
-      "ticker": "MAERSK-B.CO",
-      "sector": "Transport",
-      "title": "Geopolitical uncertainty and the resilience of container shipping stocks - Container News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSXBRaTI4Y3ZWYjJpNzI5Tl93Wi1HNVlwblNHN2dxejgyLUlvXzg2dFZKdVRxcEJpQ2syT1lMX242Nlo0eGN5Rm5vT0tPUlgzSkxYaTJYLXl4VmtfUS1CQS1fTnNnT0RTTGh3aWQ4Um90bkhHcmFJc1lSMktfNk9CazNVclA1cE1EalpSWEFMUEVNTGhkdlpLLTdNbThQYlZXenc?oc=5",
-      "date": "Thu, 24 Dec 2026 07:00:19 GMT",
-      "summary": "Geopolitical uncertainty and the resilience of container shipping stocks    Container News"
-    },
-    {
-      "company": "PetroChina",
-      "ticker": "0857.HK",
-      "sector": "Energie",
-      "title": "China Petroleum & Chemical Corporation (0386.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwYzBxZUNxWFUwZHlXc2ZaVDR0cWZ6WktaVkdnZ1RqQ1o0RGJRZ1l3X1ZlME56UGdsQ1lwbW1HS1A2OEhFbGNyV2FzSy12ZmpGYVlwUXVB?oc=5",
-      "date": "Thu, 24 Dec 2026 04:08:48 GMT",
-      "summary": "China Petroleum & Chemical Corporation (0386.HK) Stock Price, News, Quote & History    Yahoo! Finance Canada"
-    },
-    {
-      "company": "CATL",
-      "ticker": "300750.SZ",
-      "sector": "Technologie",
-      "title": "Contemporary Amperex Technology Co., Limited (3750.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBreHJIY3BZYXNNQllMdlQ1VG1tTHZYVkk1RTBaUWxaMm5XWkxickE2UnA0clJrMGVSblV5bEFnUHhJSEI1ckprSFpDZjF3WUtPUzRkQ3p3?oc=5",
-      "date": "Thu, 24 Dec 2026 04:08:48 GMT",
-      "summary": "Contemporary Amperex Technology Co., Limited (3750.HK) Stock Price, News, Quote & History    Yahoo! Finance Canada"
-    },
-    {
-      "company": "CATL",
-      "ticker": "300750.SZ",
-      "sector": "Technologie",
-      "title": "Contemporary Amperex Technology Co., Limited (3750.HK) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NWVkyN2dCcU4wWVdDbUdnQ0NGSWxXbERGVnpNa0JBSlY2SGVpQlp2bS1oRjJWY25zNUZSbzJINFFyby1rZG1iaWxXcWxZM2tERm55U3pB?oc=5",
-      "date": "Thu, 24 Dec 2026 04:08:48 GMT",
-      "summary": "Contemporary Amperex Technology Co., Limited (3750.HK) stock price, news, quote and history    Yahoo Finance Singapore"
-    },
-    {
       "company": "Zijin Mining",
       "ticker": "2899.HK",
       "sector": "Grondstoffen",
-      "title": "Zijin Mining Group Company Limited (2899.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EY01FYjdXODVXY2pOQ0hmbnhxQ1BNd1Zxc25aLU1RZzlsYkZ2U3pUNzQ4eGFHcW5VWXdrUGl0NzZoV1d5YndHV0hFSzA4TzZ6Y0FiVkJR?oc=5",
+      "title": "Zijin Mining Group Company Limited (2899.HK) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BZnA1VjFVZ1NTd18zY2lyODBMQXFtaVRvNVJoUEpMODdGQTEtaDRRNFl3SXZQVXJmQk90UVpxQ0NMSVNDeEo3VVpGNzFOYmVIRDNzaHpB?oc=5",
       "date": "Thu, 24 Dec 2026 04:08:48 GMT",
-      "summary": "Zijin Mining Group Company Limited (2899.HK) Stock Price, News, Quote & History    Yahoo! Finance Canada"
-    },
-    {
-      "company": "Zijin Mining",
-      "ticker": "2899.HK",
-      "sector": "Grondstoffen",
-      "title": "Zijin Mining Group Company Limited (2899.HK) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5feVkwdWFTZkZ3UWlBWjhIazRvME5XRFJ2N05RVTdmQWRCdmNORTRGcjA2Rk5OS05jdjRTa2RmVVJYMUhSZU9fbWFha1BtUTVNSGJvQ3dR?oc=5",
-      "date": "Thu, 24 Dec 2026 04:08:48 GMT",
-      "summary": "Zijin Mining Group Company Limited (2899.HK) stock price, news, quote and history    Yahoo Finance Singapore"
+      "summary": "Zijin Mining Group Company Limited (2899.HK) stock price, news, quote and history    Yahoo Finance Australia"
     },
     {
       "company": "Zijin Mining",
@@ -1104,28 +1374,10 @@
       "company": "Shin-Etsu Chemical",
       "ticker": "4063.T",
       "sector": "Grondstoffen",
-      "title": "Shin-Etsu Chemical Co., Ltd. (4063.T) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VQ3dQQjZfU1RvSjAzZFBEWVBTR250WExRRWY1Z0c0RE1pWm1kM1R2aW11S1NVa0dZdDlJV1FXT3RzdmlMTnZ4M3JNSW5vVDNPUVZHOQ?oc=5",
-      "date": "Thu, 24 Dec 2026 04:06:00 GMT",
-      "summary": "Shin-Etsu Chemical Co., Ltd. (4063.T) Stock Price, News, Quote & History    Yahoo! Finance Canada"
-    },
-    {
-      "company": "Shin-Etsu Chemical",
-      "ticker": "4063.T",
-      "sector": "Grondstoffen",
       "title": "Shin-Etsu Chemical Co., Ltd. (4063.T) stock price, news, quote and history - Yahoo Finance Australia",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FdG1Da3l1M3ZEWWZwYkI1dDRiWHFCNUJlc2R1WmFwVHc5bmd6QUVZMjROWk5HNXM5RXNGY1VVandKOWxwMkQ0S1pMVXlFQjI1YkhxZA?oc=5",
       "date": "Thu, 24 Dec 2026 04:01:18 GMT",
       "summary": "Shin-Etsu Chemical Co., Ltd. (4063.T) stock price, news, quote and history    Yahoo Finance Australia"
-    },
-    {
-      "company": "BHP Group",
-      "ticker": "BHP",
-      "sector": "Grondstoffen",
-      "title": "BHP Group Ltd (BHP) Share Forecast & Analyst Price Targets - TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NRllFQWxxR21QRFczaFVFVzJWMHBNMTRjZnktRHc5Q3ZyYjMyd3JnaUpWMlJRbTEzZWRaUFQ5RUkwaU5GVTlvUkpKQlZwNWg3Z0h6cVd6OFFfTjQ?oc=5",
-      "date": "Thu, 24 Dec 2026 03:15:01 GMT",
-      "summary": "BHP Group Ltd (BHP) Share Forecast & Analyst Price Targets    TipRanks"
     },
     {
       "company": "UPS",
@@ -1135,6 +1387,15 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQejdLS05jRE51azY5Y0dldks0WTlrYUpKSDFJUHpDUWtwR2ZuQTM4amxZVXNCU2VMNEhRci1pOUh4LUtEcUF0Qm1veVNDZ01ZT0hwS09ybC1rTzZVT2w4MDltSkwzQW9wWUczczcyZFpIa2xyYW5ERlVtZGtGRW9iRllsb3E0SkhMYnRRWFkxQ0lGSGhObDRTOHR0MWc?oc=5",
       "date": "Thu, 24 Dec 2026 03:12:00 GMT",
       "summary": "UPS (UPS) Stock Could Be Undervalued After Cash Flow Rebound    Yahoo Finance"
+    },
+    {
+      "company": "BHP Group",
+      "ticker": "BHP",
+      "sector": "Grondstoffen",
+      "title": "BHP Group Limited (BHP.AX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pMDhmOGlqUUdsMmUtb1g3bk9Va3ZXTlZvM0dmcHBMNUgxbldaRGNaSVluVmZieUdyX2VENlB1NzZpR3pueUtPM29Fb2NMSjMtcFBiag?oc=5",
+      "date": "Thu, 24 Dec 2026 03:10:04 GMT",
+      "summary": "BHP Group Limited (BHP.AX) Stock Price, News, Quote & History    Yahoo! Finance Canada"
     },
     {
       "company": "Zijin Mining",
@@ -1173,13 +1434,13 @@
       "summary": "Saudi Aramco Base Oil Company - Luberef Market Cap – TADAWUL:2223    TradingView"
     },
     {
-      "company": "ExxonMobil",
-      "ticker": "XOM",
-      "sector": "Energie",
-      "title": "Anthropic, SpaceX, Nvidia, Broadcom, MP Materials, Super Micro, and More Stocks That Explain Today’s Market - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRHJJOTBrNmV6TVpVM2RHT3R6VHp3TWpmQ0Z3dEJzVDBmN3N2VkhmQnBTVjNobmRlRnBJTGlPOTRKMXlaeHNuQUpXNXlHNVk3U0RZZERjdGVySGNTZHBVQllVNDg?oc=5",
-      "date": "Wed, 23 Dec 2026 21:49:00 GMT",
-      "summary": "Anthropic, SpaceX, Nvidia, Broadcom, MP Materials, Super Micro, and More Stocks That Explain Today’s Market    Barron's"
+      "company": "Vertiv",
+      "ticker": "VRT",
+      "sector": "Technologie",
+      "title": "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1hFc25VSGpvXzgxOU0xVXpoMHlQWHJ5V3hFczdfLXNWZUlBc1B5MGNOWG1oc240SDNObmlIek9oZm9oQXRNSnlzREZ0LWFjSDRXZmRnX0FvQ05JeTV1VXF0Ni1CRzUyc2prclE4ampDY1JnbFJLOFU3SDkwa2dOMU44VVg0M1Q4Y2lCd0czaGJmeXgwd1FwdlAyR25ZUmhtbUF6em84RWR3ZHdiQkxkSXNkaUdjZDVSZ3BlWHNLYw?oc=5",
+      "date": "Wed, 23 Dec 2026 21:30:02 GMT",
+      "summary": "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027?    The Motley Fool"
     },
     {
       "company": "Allianz",
@@ -1189,15 +1450,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJSG5TMkhXVmM5NjcyWmlzQzJPanlVM19oZXY2OGxpNjh5Qk5HS2ZIUEk4ODVpVUhocnFXMTdZaUtJUXp0UnVMVTBERmZBVm9ja01KODJQQmR3cC04U1RlTVZwSmluQlU?oc=5",
       "date": "Wed, 23 Dec 2026 21:00:00 GMT",
       "summary": "Allianz US Short Dur Hi Inc Bd A USD (0P000196L2) Stock Forum & Discussion - Yahoo Finance    Yahoo! Finance Canada"
-    },
-    {
-      "company": "Allianz",
-      "ticker": "ALV.DE",
-      "sector": "Verzekeringen & zorg",
-      "title": "Allianz Europe Equity Growth CT EUR (0P00009QB4.F) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JSE8wUWxTWjF2RU41SVc4dHo3NWk1R2FMWFRDajJTeThhUFdJand5em91SF9sX1lBY3hnSVVteVVrQ0dQUVk3SnhJZW1YUXVDcjFkMV9jSWxwaWFjdUxkU3NzYw?oc=5",
-      "date": "Wed, 23 Dec 2026 21:00:00 GMT",
-      "summary": "Allianz Europe Equity Growth CT EUR (0P00009QB4.F) Latest Stock News & Headlines - Yahoo Finance    Yahoo! Finance Canada"
     },
     {
       "company": "Shin-Etsu Chemical",
@@ -1227,15 +1479,6 @@
       "summary": "Should You Buy IonQ Stock Before 2027?    Nasdaq"
     },
     {
-      "company": "Vertiv",
-      "ticker": "VRT",
-      "sector": "Technologie",
-      "title": "What Matters Now For Vertiv Stock? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlFKZlhrRWZObUY4MW9TM29XQlZWMF83S0ZZblVxQjVxcnprN18tMUtZT0dxT1ZuXzByNkYtNnh3RDJ1OWZhck11dHZSeW1jdU9qYjlYR3h3cDkzLXQtMExrZUdlMEZ4YWR2NzZSQkhrZDAyb0RyN0g5dkpjbWgtMkNCRmdoR2dkOHVTZW10WC1yclU?oc=5",
-      "date": "Wed, 23 Dec 2026 19:30:12 GMT",
-      "summary": "What Matters Now For Vertiv Stock?    Yahoo Finance"
-    },
-    {
       "company": "IonQ",
       "ticker": "IONQ",
       "sector": "Technologie",
@@ -1252,33 +1495,6 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VUTFoWlNJOWlKZG9LeGdIYllkeTZsa2NOcTJSeU1hSldlcG5rMXB6WlFKS3ZjemlsUGR5b0h4b3F2VXExOEtFQkFlLWIwTk55Y0NJ?oc=5",
       "date": "Wed, 23 Dec 2026 19:16:44 GMT",
       "summary": "Volatus Aerospace Inc. (ABB.F) Stock Price, News, Quote & History    Yahoo! Finance Canada"
-    },
-    {
-      "company": "ABB",
-      "ticker": "ABBN.SW",
-      "sector": "Technologie",
-      "title": "ABB India Limited Market Cap – BSE:ABB - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mZXA2NG8yVTBvUG5nZVMyT1QydXpmZEdSaFNzTlhGVmJ1bWFxajVWRm91bzhGdDdRalpKaHFGTTQ0V2hROUkzODNfZXNVclNpb1BNdGdPWTIybGdNVlZST2ozVDhTQjcwVnZvTmlBWE93dWNF?oc=5",
-      "date": "Wed, 23 Dec 2026 19:04:26 GMT",
-      "summary": "ABB India Limited Market Cap – BSE:ABB    TradingView"
-    },
-    {
-      "company": "Allianz",
-      "ticker": "ALV.DE",
-      "sector": "Verzekeringen & zorg",
-      "title": "Allianz Se Stock Price Forecast. Should You Buy ALV.DE? - StockInvest.us",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSQmtQSWhBMEpudGJFZG4tX2ZmbXZ3Z2otOE9hUXhwNE54MXl4azhuUDRUT0xyZnRLc1JyWk96cFBscFBQLVg2U2JCOA?oc=5",
-      "date": "Wed, 23 Dec 2026 18:49:51 GMT",
-      "summary": "Allianz Se Stock Price Forecast. Should You Buy ALV.DE?    StockInvest.us"
-    },
-    {
-      "company": "Uber",
-      "ticker": "UBER",
-      "sector": "Transport",
-      "title": "Is Uber Stock Worth More Than Its Rivals? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblBlNWpUWThjVTBGVG9RR0ktVE1YcW9TTkZrQld4cGs4VmI0VWkwUXdPU0Z3WldVcHRIczFFRUtYQkhjdEoxOW5wQTZzbzNzeU1XNDFRMHBnOTZ3Uk81LXNhVFNnVnZ2alVnVXZGbDNiUGhwMlMtUVFnWEZMVGtCOXhHQnJwY0lIRlh5cE4yanVYMnE1TzkwVA?oc=5",
-      "date": "Wed, 23 Dec 2026 18:26:11 GMT",
-      "summary": "Is Uber Stock Worth More Than Its Rivals?    Yahoo Finance"
     },
     {
       "company": "Eli Lilly",
@@ -1299,26 +1515,17 @@
       "summary": "Truist Sees Eli Lilly Stock Reaching $1,708 After 15 Deals in 2026    TradingView"
     },
     {
-      "company": "Allianz",
-      "ticker": "ALV.DE",
+      "company": "Eli Lilly",
+      "ticker": "LLY",
       "sector": "Verzekeringen & zorg",
-      "title": "Allianz SE (ALV.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jcm5YZWpCV1dxdEJpZkR5WXMzbW4wUlZfTllld1g3OGtMNWxiVVpWYy1MOTBzMXFKNFNmOWQ2dXJWcmpmQ0EwYUdGaFpCZGw1MGlGSg?oc=5",
-      "date": "Wed, 23 Dec 2026 16:36:06 GMT",
-      "summary": "Allianz SE (ALV.DE) Stock Price, News, Quote & History    Yahoo! Finance Canada"
+      "title": "Eli Lilly and Co (LLY.HA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PTnVJMmtIcUl2a1ZmS19iY2Z5MmphVDRnSHZOVzlZTi0wWDVwSXBkdVQ5clhkakQ3SnJJUE9lZXE3OFN3Y0dsajRFc3ZkQmJUcFM1RkNwRGw0bmN2SGw4cTJWNXE?oc=5",
+      "date": "Wed, 23 Dec 2026 16:25:01 GMT",
+      "summary": "Eli Lilly and Co (LLY.HA) Stock Price, News, Quote & History    Yahoo! Finance Canada"
     },
     {
-      "company": "Maersk",
-      "ticker": "MAERSK-B.CO",
-      "sector": "Transport",
-      "title": "Hapag-Lloyd Aktiengesellschaft (HLAG.DE) stock price, news, quote and history - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFLWFHRW1LTWpicWVtYTRXM1NaQzBDanhxX3VIc1U5X3l0RERWNnhvSjlCdktCSmVkcmU0LXJRN3NQVHBJd1JRQTJSU1h1dlNld0FVOVBR?oc=5",
-      "date": "Wed, 23 Dec 2026 16:35:22 GMT",
-      "summary": "Hapag-Lloyd Aktiengesellschaft (HLAG.DE) stock price, news, quote and history    Yahoo Finance UK"
-    },
-    {
-      "company": "CrowdStrike",
-      "ticker": "CRWD",
+      "company": "Palo Alto Networks",
+      "ticker": "PANW",
       "sector": "Cybersecurity",
       "title": "This Magnificent Cybersecurity Stock Might Be a Better Value Than CrowdStrike and Palo Alto Networks Heading Into 2027 - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHh2SUR4ZlFtWllmXzluOUxCaVZLRWxNb1EwLVpENWlZN2tsVzlYMVNWMmp5Tk1jTW1UV29xdHBCd2xBRllFX3IxQWtXNzNhV3NQb1ZHSlI5ZnFfbEE2RUE0U1hGakxxeV80bUxFUVpNNDNTZG1SR2NUR1MwczRlZ0doV2NoQVZlNUZnUzgzUk5KVHdneWtvUVd6akt6ZmFIQmQ1NkUzY3d4MTV3Q2Z2UEhYSkRhLW1WYlEwVklVTlloN2NUWGlfaWFrV3V5a3V3cTN4UUhKUXE?oc=5",
@@ -1335,15 +1542,6 @@
       "summary": "IonQ Is Down 32% This Year and Sliding 6% Today as Quantum Stocks Sell Off. What Will It Take to Get IONQ Stock Back to $40?    24/7 Wall St."
     },
     {
-      "company": "Maersk",
-      "ticker": "MAERSK-B.CO",
-      "sector": "Transport",
-      "title": "A.P. Møller - Mærsk A/S (MAERSK-B.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VMzFmVDFkZTd2cGZ6cEkyVHBIVHJabUxSem5vcktZMjNkOHF5OUZHR0NYTGkzTUhndFdpVW5fMlBEbjdYeXNjUVRoMGF5S2lfMHFtdVhySm5NRjQ?oc=5",
-      "date": "Wed, 23 Dec 2026 15:59:55 GMT",
-      "summary": "A.P. Møller - Mærsk A/S (MAERSK-B.CO) Stock Price, News, Quote & History    Yahoo! Finance Canada"
-    },
-    {
       "company": "IBM",
       "ticker": "IBM",
       "sector": "Technologie",
@@ -1351,15 +1549,6 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbFE1MWVVZTVwSFVyQmNXcDRfWTNJZ0NsalhROVI5MUxwVzB2VXAyUXI0QklrUjA2aWdmcGx2dmJzTFkyYmtnVjhjeUN6WkVBUjVSakFqbkF4bTNGdTBTSzNtbXREaFVBaGRfNjRRMncxNVBqdDNNOXpkaHp1dU03OEtZZl9vUWUyWEx3QW9tVzdEM3JGYzJaeFpsYjZ0VHp3dy1J?oc=5",
       "date": "Wed, 23 Dec 2026 15:58:00 GMT",
       "summary": "“Buy, Buy, Buy”: Jim Cramer Backs Josh Brown’s Bet on IBM Stock    24/7 Wall St."
-    },
-    {
-      "company": "Frontline",
-      "ticker": "FRO",
-      "sector": "Transport",
-      "title": "Our 3 Best And 3 Worst Dividend Picks Of 2026 - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM3BWOTlKdmZRbTBYZzA1NXZBR3JMMDZnenA4aE14c2l1ZVlZRnltYmlRVkVfdWxVQW5paHZXYzdjaGJxY3RjZDRjUmJHMl9fVXhPZ3FXYldBR3NfMHB4bnRVNU5iWGR2V1lUdjYwa0poZ015cDJ2Y2RDZzdPQ0J3Z3hMY3JhRE80cDVJV0Y3UQ?oc=5",
-      "date": "Wed, 23 Dec 2026 15:55:00 GMT",
-      "summary": "Our 3 Best And 3 Worst Dividend Picks Of 2026    Seeking Alpha"
     },
     {
       "company": "ABB",
@@ -1389,13 +1578,31 @@
       "summary": "Is Uber Stock Worth Betting on Following the Darden Partnership?    TradingView"
     },
     {
+      "company": "BHP Group",
+      "ticker": "BHP",
+      "sector": "Grondstoffen",
+      "title": "Why Copper Could Be 2027’s Best-Performing Commodity - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU09MODdEX21lRENvUnFhWkd6czJNcC02QWNDMWtJOThWSm4yX0lTWV9IN3d3c18tb2toWktwVVhSS0wxTHI0SHNpSFpXQmFndVBRam5XZTNjUGY3VXI3b25oeWY0V1BOSDNjRUNrMThXaDhCM2xZUnJDeWprRTlkMU9mX2UxcTlIVHg2TUVnZGxMVHRfcTZMTUFTOA?oc=5",
+      "date": "Wed, 23 Dec 2026 15:08:02 GMT",
+      "summary": "Why Copper Could Be 2027’s Best-Performing Commodity    The Motley Fool"
+    },
+    {
+      "company": "Eli Lilly",
+      "ticker": "LLY",
+      "sector": "Verzekeringen & zorg",
+      "title": "Here's How Much $1,000 Invested In Eli Lilly 5 Years Ago Would Be Worth Today - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdTFMQzU4ckVvc2lSTUFNTE1fV1NYeVFQdklMZXJWeWRUdHdVdkpLdVZfSGhkYWw5Y1IyZ0MzaHFzeHAtbnlpZlV6a2lYS3VyYkp6RU14UV9Sd2NKMlgwRUFGUXhoWE82R3FfLWQ4V2NoeDNYVVkzNGc0czlmMGJoNWg5a09IUi10SVlfWFNyNkhSdHdSRy12QWhYS3ppY0Y4MEF2WDR3VWp5NmpjU29QODZySFVfZDNWdDBr?oc=5",
+      "date": "Wed, 23 Dec 2026 14:41:22 GMT",
+      "summary": "Here's How Much $1,000 Invested In Eli Lilly 5 Years Ago Would Be Worth Today    Benzinga"
+    },
+    {
       "company": "Frontline",
       "ticker": "FRO",
       "sector": "Transport",
-      "title": "Frontline Stock Falls 1.32% to $49.78 as of 9:31 AM ET - 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5U2ppTjVCbE1tbmJPMUpHX2ZZNnFzVVdyd1F3ZHBKNGF0Uk1lVVEyVld2MFdRWkV0SV9LV09mQTNMdnpweXF1X2w2eGlENU1SbHpybU1EU0pHb1gzWnVLTEZR?oc=5",
-      "date": "Wed, 23 Dec 2026 14:45:03 GMT",
-      "summary": "Frontline Stock Falls 1.32% to $49.78 as of 9:31 AM ET    재경일보"
+      "title": "Robots deliver Christmas pizza to Ukrainian frontline troops - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Kb0pfSFJKSmVudi1saTZUNWxVZWFkbV93VmwzZUl6VmNVSi1mbXRQc0ZqcDZwdHBoS3VSZ2x5T0hOSU8yN0M5ajFhVlZLbHVLcnVkU0hkR2VReEltMXRuSGFrYjJnekU?oc=5",
+      "date": "Wed, 23 Dec 2026 14:31:00 GMT",
+      "summary": "Robots deliver Christmas pizza to Ukrainian frontline troops    Reuters"
     },
     {
       "company": "Maersk",
@@ -1414,213 +1621,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRdzV5VTZzVTJhdjN2aFA3aThWbVZMX09jWjNUS2hHdTFwNGN3Uzc5QVFOZVh6VnN4WklPU3FJeks5RzAyVnV6SW4xdlZOUEpXdTBsSkhyRWpKLUdodHc?oc=5",
       "date": "Wed, 23 Dec 2026 14:30:00 GMT",
       "summary": "BHP 270115 90.00C (BHP270115C90000) Stock Options Chain | Quotes & News    Moomoo"
-    },
-    {
-      "company": "UPS",
-      "ticker": "UPS",
-      "sector": "Transport",
-      "title": "Air Fleet Expansion Might Change The Case For Investing In UPS Stock - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEVRX3lGSUdPTW1HRHRIQUlocUZ3Ulp2MVFPOEJsM25ualRxQm4zSF93aWhNUzZZbzdGZjhTWnA4bW5VZHgwTTQyMWZPVF9zT2FUSkJMTHlGaVBNRXlGMVlFSWctZzFKWG9OMDZQR0RZVmFpZ2NCc0c4SGFKYkNIQ3BTTEJabm9qaVpyMGFDeENHWnVXWVYzQ0tvUVJmZw?oc=5",
-      "date": "Wed, 23 Dec 2026 14:12:16 GMT",
-      "summary": "Air Fleet Expansion Might Change The Case For Investing In UPS Stock    Yahoo Finance"
-    },
-    {
-      "company": "UnitedHealth Group",
-      "ticker": "UNH",
-      "sector": "Verzekeringen & zorg",
-      "title": "UnitedHealth Group (UNH) Stock Looks Below Fair Value Despite 29% Fall - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSFlQWWJiYXFEdjJ6OERVMlQ2TTh3VWZNZnBiR3lwMEJKaEpLdDhHSXZZVHE3VlJzNHRZa0dBX2dmdTRNeFpKWGdlbk92VE9Nb3lnWkY5VU5KazdIeEpYSHY5Q2tQaEdacnBoa0hQdEFndjB2eU1leEk1Z0hHZlpjcXlIbXFSUGtoRlAtWC1VbWVBN3JSWFZodHEtTnh5cGxjWkxYMjJTQmNTQ3B4M0N3a3pZOFVZSGZWb1JxOU0zR05FSXlxWmNCOWtoOEIxbXlw0gHWAUFVX3lxTFBLYkV0WGgtOUg1UDIyUEpMWmc1NW56czhOckxld1lMZElxSk9TdS1uUy0zLWd3OTNiYmhYb2tJMGp6bGtlMU9sM2FENjFrX21xUFNNNi1IeTdzX0h2YkJ3SDZOYWRCVFZGcGNOQlFZQlMtVnFiY2N3Y3pVR1RCeDZYODVEc3hCSHdpTnJJNDJGcmxxb0dxZE95dW9pZzVrZk9VeTFTVEJuRUVqQnhBbHBRWUpMQWNSZGUwZV9jdkFYSHdyZDN6d0F5VG1nQVhLSk1qOXEzWUE?oc=5",
-      "date": "Wed, 23 Dec 2026 14:11:58 GMT",
-      "summary": "UnitedHealth Group (UNH) Stock Looks Below Fair Value Despite 29% Fall    Simply Wall St"
-    },
-    {
-      "company": "Palo Alto Networks",
-      "ticker": "PANW",
-      "sector": "Cybersecurity",
-      "title": "Palo Alto Networks to acquire Terra Security (PANW) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTG5QOU5aanBFUWRlSF9sVGJNOS0wc2JhbWx2NmNPZ0poQ0JER1NxZVRVU0l3ZXZPbV91azZpbFFxaS1nTldvcjNoQ1hHbjFvNm1oZEsxNnpkLUpiU3A5X1ZTdndNZW41MU9pWjZYWUtmeUNQSHZkVDhuMUlMQmtyX3YzZWlzbWNzeEE?oc=5",
-      "date": "Wed, 23 Dec 2026 14:05:25 GMT",
-      "summary": "Palo Alto Networks to acquire Terra Security (PANW)    Seeking Alpha"
-    },
-    {
-      "company": "Saudi Aramco",
-      "ticker": "2222.SR",
-      "sector": "Energie",
-      "title": "Mideast stocks-Gulf bourses end mixed as shipping risks, regional tensions weigh - www.marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOaDFRRkt4WlFGVHFqQURQcUN5MnJqdUh6Q2xzTDR4UzlYdmpBT1FHdGwxa1YzeUl1cG13LVQxYUJNYWNqSDRETDRndGhoNjExS2pnR1FNMlpXWk1jampsQ3B2ZzBXUzl3cjhWQURjeGJseWRNRVBuMmVRNXFKMl9tRHIxc2dvX0xNUG5MMEI5UUxjVHJuaG96S2RpcVFZaFlzYzk1Z29tTG5UUHE2Y3ZSbDcyX0hLWDQxME83VHZxTGNBc0JkYThFb1h5OXJ6UWdScGExZVpyUFRhVVlQSDdaLTBPaXAwY3NfRmhHTFpqU040a2pIbTdQZ0xxelAwOWlKY1BYR0lfUVQ3U29JenhxbzZ0Y1NXWlBRc3pFR1FGYVYwWWpoSU82aThjV1d3S0VUN1p6QXFjTQ?oc=5",
-      "date": "Wed, 23 Dec 2026 13:41:19 GMT",
-      "summary": "Mideast stocks-Gulf bourses end mixed as shipping risks, regional tensions weigh    www.marketscreener.com"
-    },
-    {
-      "company": "Eli Lilly",
-      "ticker": "LLY",
-      "sector": "Verzekeringen & zorg",
-      "title": "Here is What to Know Beyond Why Eli Lilly and Company (LLY) is a Trending Stock - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON1RRMXF1TEN5SHNud2t3NVdNNVdDS1JiTmFiNDExRW1KeEtaandvZnR0SUljMERkYjNMejVDLXFBcEd1cmlLLTBySnMta3RIU0c0M19BQ3RlYTUzMFRsZkhLZU9uZkZoeWdybk53Yk40bFJuQmQ3SVB2eXd6Y3BhYWRWVHpSckRyNXlvUUJRU2R5V1Fy?oc=5",
-      "date": "Wed, 23 Dec 2026 13:00:06 GMT",
-      "summary": "Here is What to Know Beyond Why Eli Lilly and Company (LLY) is a Trending Stock    Yahoo Finance"
-    },
-    {
-      "company": "Palo Alto Networks",
-      "ticker": "PANW",
-      "sector": "Cybersecurity",
-      "title": "Why Is Palo Alto Networks Stock Gaining Wednesday? - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMzFPMUViWENxMlZIVGdtSnlCaUZrRlRrZTNIRlB3QkNRbG9nbkpNZUVRdDZmNzV3VXlDZjYwTXVDcU5DSVJVNTgyamVQRms1Q3lOWXJWekhVb2k0cDE2WU1Qd2VhV0EtclhwTDk1ZnJBRDNVMHNEMV9pQmR5ZUdSdjVkcTdJYjJ1TUctenlaX2xWMGR6R0dmc3Y2Tk1BS0lTY01IZA?oc=5",
-      "date": "Wed, 23 Dec 2026 12:05:32 GMT",
-      "summary": "Why Is Palo Alto Networks Stock Gaining Wednesday?    Benzinga"
-    },
-    {
-      "company": "IonQ",
-      "ticker": "IONQ",
-      "sector": "Technologie",
-      "title": "IonQ Stock’s Real Risk Is New Shares, Not Cash - Trefis",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSmwyM213U1UzUXh3QnRublB0NFJmUVBfZ0dnY0pPS1B5V3hkSHpwTDgzMkg0R2pNckZSbnVCZHppLWc4bWRCNTh5NHdkUXdabnZJaVNWMFJDV283R2wtZmU1TER2VnBjMEU0QnZKbno2U1hWS1lNMjlkZlpROGNzcE5NcU1lVzFoQ2phbGhGemswM3BqUHJOd1lNSExwLUYyckltcGJ5QTZLQQ?oc=5",
-      "date": "Wed, 23 Dec 2026 11:38:12 GMT",
-      "summary": "IonQ Stock’s Real Risk Is New Shares, Not Cash    Trefis"
-    },
-    {
-      "company": "DuPont",
-      "ticker": "DD",
-      "sector": "Water",
-      "title": "DuPont: A Continued Transition Story Finalizing Its Transition - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTJPbnh6bW9uWDZMRUhRZEdMMWN6TVVrc3Mta1pOZWJQczM2VG5jRHdOU2dWWmNTUnBFbnFwdDZlVjlzSkwzeGdzTVI0TWh0ZVFWd3dSbUNNMnlfQUdnRlZPb1pDVXQ2UmwxRDZ3Ym9BMWNnUUVVNWkxODF5eS0tUU54Zy02M1ZjZFZBd19MZ3V6U2JIVGYyX0JLcUphYlZMTm9xSg?oc=5",
-      "date": "Wed, 23 Dec 2026 10:27:39 GMT",
-      "summary": "DuPont: A Continued Transition Story Finalizing Its Transition    Seeking Alpha"
-    },
-    {
-      "company": "ExxonMobil",
-      "ticker": "XOM",
-      "sector": "Energie",
-      "title": "Are You Overpaying For ExxonMobil Stock Versus Its Rivals? - Trefis",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZWNmRWtjSDMyOEFxX2dYUlJWTVZyQ3dHMV9ENmpXS0xXR1V5S09iSHBVZEhKeDc1cS1HM3FGcVNZU19oRW1IWHd0T0psTld1emZzUlJVWnZrN1AtdF80aXNvNzhCRW9XdjJzTlc3MjU1NEhMNi1YcUdGRGdud3BJUzh2QVAtUUF6aG9kMjB4OF85TkdtYjRfcmxHOXdvVXc3VkRLX0NCdzRjeVIwXy1oMWZXZVlWSnNt?oc=5",
-      "date": "Wed, 23 Dec 2026 10:23:03 GMT",
-      "summary": "Are You Overpaying For ExxonMobil Stock Versus Its Rivals?    Trefis"
-    },
-    {
-      "company": "Saudi Aramco",
-      "ticker": "2222.SR",
-      "sector": "Energie",
-      "title": "Saudi Aramco Stock (2222): Why So Calm Amid Reported Attacks in December 2026? - Admirals",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVmtpODhMdS1zOHpwWXhpemYtTEVYeHFsdzZuQmh0N3V0S3RHRmtrc20xMVB0WUU4R0Z3eWowbDdWUnJyZE11YTBKOV91OFhJTHk3U0pmZTNrNmNqeUs5M2xqTmNic2ppdGFkNU14bTV3dTdhM3E0S1c5cGJPMDcyaFBB?oc=5",
-      "date": "Wed, 23 Dec 2026 10:07:09 GMT",
-      "summary": "Saudi Aramco Stock (2222): Why So Calm Amid Reported Attacks in December 2026?    Admirals"
-    },
-    {
-      "company": "Saudi Aramco",
-      "ticker": "2222.SR",
-      "sector": "Energie",
-      "title": "Brent in limbo amid Houthi attacks and US' stock build - https://www.engine.online/",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbEdycjQ2MzhUWXkzNnJST2hqSURfUWNYWDhRY2FiN29fTW9LUldiNnJBWndUb2k3ZXQ5RV84MHBXRXg5d1R6cmU3OGw0U0JBS0pSZU5PN1FRY2pCNnpUNF9pOU9qNTZicTdEaWZONUVXMTYtdzN0Z1BYSWkxMFJWejczSnpBLVNUNllXY3N0RWJQT28?oc=5",
-      "date": "Wed, 23 Dec 2026 10:05:01 GMT",
-      "summary": "Brent in limbo amid Houthi attacks and US' stock build    https://www.engine.online/"
-    },
-    {
-      "company": "ABB",
-      "ticker": "ABBN.SW",
-      "sector": "Technologie",
-      "title": "Weekly Recap: ABB buys back 506,512 shares and extends financing with U.S. dollar option - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSEhxdzJnSHRHZTBSN3djNHRsQldqbExNQTloYThXQWcwQ191cmNkODVSVFlJSmZEUzY4TE9NV010bWxmbDMyZlEteW9RZDZ5XzdITXlZdU9FVW9yOU9EbFVBb3NMdURqLTRkeDZya3dKWEYxR2FfbERkWWVOV2ZJYWN3dm0yQl9EaHEycnhXRWdpRmQ5bE5PeHdQc2lxSmZOcEx1SDRldldENVN6T21wME9MUDFiZldFQXVqU29DR2lFOXg0MG4ta3lkVW9uZTFCMXhvWU54aDkyLXNwNXpPZzdB?oc=5",
-      "date": "Wed, 23 Dec 2026 10:00:00 GMT",
-      "summary": "Weekly Recap: ABB buys back 506,512 shares and extends financing with U.S. dollar option    TradingView"
-    },
-    {
-      "company": "Eli Lilly",
-      "ticker": "LLY",
-      "sector": "Verzekeringen & zorg",
-      "title": "Eli Lilly: The Market Is Getting Harder To Convince (LLY) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnpqVDBpOGhDcGdvbnpMZXRNLTRGOWYyMllIemw1eXZlYWdadzBYZDlGLVVCRkIzU0J1TWc1NGp6YjdQSnRxRm9iT2p5QUpUdXI5MWdUeDIwWl9sdDVQWXcwSmVSNlFTU3F0cm9JUWdwak53UkJWOVF5YXc3ekJNanBQTzJPSEpZWDY3a1pQREhFZFhodHc?oc=5",
-      "date": "Wed, 23 Dec 2026 09:03:51 GMT",
-      "summary": "Eli Lilly: The Market Is Getting Harder To Convince (LLY)    Seeking Alpha"
-    },
-    {
-      "company": "Maersk",
-      "ticker": "MAERSK-B.CO",
-      "sector": "Transport",
-      "title": "Maersk vs Hapag-Lloyd: Same alliance, different stock market performance - Container News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGlwZ2pzeklzVWN4NmVJdHdKclQ2MWZSbUhkaURyY0duRzJ5WGstNlZlODN1N29LdkpQUi1adG9nbWRpQU1yVm1lbk9ZTFBBbUg3Y2NURDNwc29KRHhXVVZtNVlEcFN2dUU1dXpWa21RMU9TZEozRE9TWjFxVV9uMWtwSXBCVm14MndZV1RuaFozVkwyNVlLTHd4NGNLQ3M?oc=5",
-      "date": "Wed, 23 Dec 2026 09:00:36 GMT",
-      "summary": "Maersk vs Hapag-Lloyd: Same alliance, different stock market performance    Container News"
-    },
-    {
-      "company": "PetroChina",
-      "ticker": "0857.HK",
-      "sector": "Energie",
-      "title": "Hong Kong Stocks Stage Defiant Rebound: Hang Seng Index Closes Up 1.63%, Led by Internet and AI Application Shares, Oil Stocks Also Strengthen - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11Sm9UYTdnSVJtOWhPd01wakc3OVVqcndSaHBmT3VTSWx6Y1RKbGRiRjJMZFhKRGxVVW1TRldXYVV1R1RMWEpHWTJYdVhlYWhQN1ZNbGRSWTZreDI5dGFIM2VZQXBRbGsteWVxTUdZaDVfaHFpWXc?oc=5",
-      "date": "Wed, 23 Dec 2026 08:56:00 GMT",
-      "summary": "Hong Kong Stocks Stage Defiant Rebound: Hang Seng Index Closes Up 1.63%, Led by Internet and AI Application Shares, Oil Stocks Also Strengthen    BigGo Finance"
-    },
-    {
-      "company": "Frontline",
-      "ticker": "FRO",
-      "sector": "Transport",
-      "title": "Tracker Suite Brings Practical AI for Frontline Work to CES 2027, Backed by 100,000+ Users in 56+ Countries - The Des Moines Register",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVE5FOTVZeGtCdndXR0dkOGdKSlVFSlV3Nm9JTlNtSjdnOWNKMGJhTC03X2c3LWRyTnM2dWp4eVVITldOdlRkbkY0dFhvdWtHSUpTckhydDNna19ESUV0S1FiaFUxdk1uTFRQX3BLSG9Yd0VaTGY3UmN0dHBBQzIzcjFtZXFQVDR4aVA4SzZHM2d3MXZvaHF5VWZoTnN4Sy1PdnNhek9sT01GdEZFZGZLRml1LWFBakx4X01tV1ExWElsUWdiektKemNCNk5PaHhDVkZfLU9uNVNHM1RJRlRmOWJScnhrcFRieTlYZ3JLLUZFblI2UmZLaQ?oc=5",
-      "date": "Wed, 23 Dec 2026 08:01:02 GMT",
-      "summary": "Tracker Suite Brings Practical AI for Frontline Work to CES 2027, Backed by 100,000+ Users in 56+ Countries    The Des Moines Register"
-    },
-    {
-      "company": "BHP Group",
-      "ticker": "BHP",
-      "sector": "Grondstoffen",
-      "title": "BHP Group Ltd (BHP.HA) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82VE5qTEZiS2h5ZnpQUDFUZ3RWTzYxU0VzY2laX0lKWU1KdzBtWmp2Yk1uR0RaeUF0bFFVQlNPM3JTYU93eDZCRW9OYXNpaEVMNUFsa1dDRWVDbHRqekRJajhn?oc=5",
-      "date": "Wed, 23 Dec 2026 07:38:08 GMT",
-      "summary": "BHP Group Ltd (BHP.HA) Stock Forum & Discussion - Yahoo Finance    Yahoo! Finance Canada"
-    },
-    {
-      "company": "Allianz",
-      "ticker": "ALV.DE",
-      "sector": "Verzekeringen & zorg",
-      "title": "Allianz Global Investors Fund - Allianz China A Shares Fund (UB00.MU) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lMGI0TWVkQkFsZ2NqNkoyNnpXWDVsYVFicmdVMzZYRGZvRHBKZ0pDdklQU3YzQkt3Rmdka05xclItSGJlcHpGZ0hoWVg4eXp1VVMtTC1qa2NSWm5GRkQwZWFsVkg3UQ?oc=5",
-      "date": "Wed, 23 Dec 2026 07:00:32 GMT",
-      "summary": "Allianz Global Investors Fund - Allianz China A Shares Fund (UB00.MU) Seasonal Returns Chart - Yahoo Finance    Yahoo! Finance Canada"
-    },
-    {
-      "company": "Shin-Etsu Chemical",
-      "ticker": "4063.T",
-      "sector": "Grondstoffen",
-      "title": "China penalises two Japanese firms over gallium exports - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY1lvWmdKd2dyeEU2TnhCNUJxYjNXV3lhWXhDVDFjTU9jbnRkbENCZUJjeHUwbG5sU2Jfa0FVMzlZVzh4TTh0Vm5UWGxVOS1wSW1hRVlpbFhiVHY4TkVYVDdlUVRBWHB4aU1RdE5OYTVxS3FhQm5PTS1ySUxGM2llc19ES2pfSFFIcFNNS1AwdEc0S1R0bEpOem8tZ2M4QkRiUngya01qcHVvdzhq?oc=5",
-      "date": "Wed, 23 Dec 2026 05:39:31 GMT",
-      "summary": "China penalises two Japanese firms over gallium exports    marketscreener.com"
-    },
-    {
-      "company": "Vertiv",
-      "ticker": "VRT",
-      "sector": "Technologie",
-      "title": "Vertiv: A Sector Discount On A Company Outgrowing Its Own Targets - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYnJvQmlRTXJhZlRBQU1HT3EzcEJlUzFpTFFhSzhrRS1pNzlPa0ZJSXZaVlZIaVNGUzcwZE83WkQxRzBqTW8xcVJ0YU5PRjRPVERUNllmODJPeEpLWHAyN1hTUmlMNXRmWURMRWFPQ0tPZ0hrbWRWM0sySXFrTWR2X2RKbkhhcmNfZGJpbDNPOXFEVlR0OENVTjYyeDlQNDB1Qy13?oc=5",
-      "date": "Wed, 23 Dec 2026 02:59:24 GMT",
-      "summary": "Vertiv: A Sector Discount On A Company Outgrowing Its Own Targets    Seeking Alpha"
-    },
-    {
-      "company": "PetroChina",
-      "ticker": "0857.HK",
-      "sector": "Energie",
-      "title": "PETROCHINA, SINOPEC Soar 3%+ as Escalating Attacks on Commercial Vessels Threaten Oil Exports - AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTDZWWDVhdi1kamhqNlFtbmdGdmtncGxNYTRFRnFrTjc0dWtjU0FDWGh4X1FJOGdGbmxQWEQzX0xUTDRaZV9pVW8yT2Rnd1JrdGtTcXpsS0hPMHhXOXRVNnRwdThIR3NaNjNaVXRrbTI5ZjROZ092SjdHUDZHT0Z5UmxnNVNONWs?oc=5",
-      "date": "Wed, 23 Dec 2026 02:37:00 GMT",
-      "summary": "PETROCHINA, SINOPEC Soar 3%+ as Escalating Attacks on Commercial Vessels Threaten Oil Exports    AASTOCKS.com"
-    },
-    {
-      "company": "Maersk",
-      "ticker": "MAERSK-B.CO",
-      "sector": "Transport",
-      "title": "Kraft Heinz Stock (KHC): 6.8% Yield After a $3.5bn Loss - Admirals",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1RsQ1V6V0ZQbmxqZEhuMDB4eWVaeGJJUE9feDF3VHprVVVEWi1VUlN1ZzFPaWNFUU80NEZ2VlV3T3dxbTR5VzRlSEJyUUljNl9xYV9CZlVPdzBqdzRUZUQ4b3dXZzVVYWRFR1BZbzJOS3ZVaDlmbEhkZnpmek93dzRWUlYxOUQzOWl1UzBXVkE2WVRMVWd6bWpYd2RuUQ?oc=5",
-      "date": "Wed, 23 Dec 2026 01:38:51 GMT",
-      "summary": "Kraft Heinz Stock (KHC): 6.8% Yield After a $3.5bn Loss    Admirals"
-    },
-    {
-      "company": "Maersk",
-      "ticker": "MAERSK-B.CO",
-      "sector": "Transport",
-      "title": "Maersk Stock: Ship Hit 22 Dec 2026, What Moves Shares? - Admirals",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeFJmYlFqY3IyTDN0MUY5SG9FaWJmWlBTMVZ1Q09abWFjc2VnTFZvYklkQ1hjSEFMTU5PZ2t6OEdBOGhPcFVGZTlkODBaV0VyQTZpQlcwNHQzVEVKVnVpcEVya2FyMU5OT0huUi1IbUN2NVhuVjVQQmQwbC1hVmFUcjJQcGZkLWxPWVM3LXdHXzRzaWtwTzdwY1kwQ001azRzVllR?oc=5",
-      "date": "Wed, 23 Dec 2026 01:01:33 GMT",
-      "summary": "Maersk Stock: Ship Hit 22 Dec 2026, What Moves Shares?    Admirals"
     }
   ],
   "errors_possible": true
